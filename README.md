@@ -1,1 +1,1 @@
-# italy-student-survival-system
+# Italy student liveability index
