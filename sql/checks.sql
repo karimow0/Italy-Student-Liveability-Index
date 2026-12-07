@@ -1,26 +1,26 @@
--- data quality checks. every query should return 0 rows (or the number in the comment)
+--data quality checks. every query should return 0 rows (or the number in the comment)
 
--- 1. courses pointing to a city/uni that doesnt exist (FK should stop this, but check anyway)
+--1. courses pointing to a city/uni that doesnt exist (FK should stop this, but check anyway)
 select 'orphan courses' as check_name, count(*) from courses c
 left join cities ci using (city_id) where ci.city_id is null;
 
 -- 2. every province has crime data
 select 'provinces without crime' as check_name, count(*) from provinces p
-left join crime_stats c on c.province_code = p.province_code and c.year = 2024
+left join crime_stats c on c.province_code=p.province_code and c.year = 2024
 where c.province_code is null;
 
--- 3. crime rates in a sane range (italy is around 3000-7000 per 100k)
-select 'weird crime rate' as check_name, count(*) from crime_stats
-where crime_rate not between 1000 and 10000;
+--3. crime rates in a sane range (italy is around 3000-7000 per 100k)
+SELECT 'weird crime rate' AS check_name, count(*) FROM crime_stats
+WHERE crime_rate NOT BETWEEN 1000 AND 10000;
 
 -- 4. grants cant be more than eligible students
 select 'grants > eligible' as check_name, count(*) from scholarships where grants > eligible;
 
 -- 5. international students cant be more than all students
-select 'intl > students' as check_name, count(*) from universities where intl_students > students;
+SELECT 'intl > students' AS check_name, count(*) FROM universities WHERE intl_students > students;
 
--- 6. population totals: should be ~59 million
-select 'italy population (expect ~59M)' as check_name, sum(population) from provinces;
+--6. population totals: should be ~59 million
+SELECT 'italy population (expect ~59M)' AS check_name, sum(population) FROM provinces;
 
 -- 7. cities in the index without rent (should be 0 once OMI is loaded)
 select 'index cities without rent' as check_name, count(*) from v_city_metrics where rent_room_month is null;

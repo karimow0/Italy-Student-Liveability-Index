@@ -87,7 +87,7 @@ I used `percent_rank()` and not min-max scaling, because Milan and Rome are huge
 ## Project structure
 
 ```
-src/              python scripts, run them in order (01 -> 09)
+src/              python scripts (run order is below)
 sql/              schema, index logic, data quality checks
 notebooks/        exploration
 data/raw/         original files
@@ -104,21 +104,21 @@ Database: Postgres on Supabase. Tables: `regions → provinces → cities → co
 pip install -r requirements.txt
 cp .env.example .env            # put your database url inside
 cd src
-python 01_download.py           # crime xlsx and OMI rent you download by hand (see below)
-python 02_cities_provinces.py
-python 03_universities_courses.py
-python 04_safety.py
-python 05_scholarships.py
-python 06_price_levels.py
-python 08_rent.py
-python 08b_city_coords.py       # lat/lon from openstreetmap, for the map
-python run_sql.py ../sql/01_schema.sql
-python 07_load_db.py
-python run_sql.py ../sql/02_city_metrics.sql
-python run_sql.py ../sql/03_index.sql
-python run_sql.py ../sql/04_quality_checks.sql
-python run_sql.py ../sql/05_value_frontier.sql
-python 09_export_dashboard.py
+python download.py           # crime xlsx and OMI rent you download by hand (see below)
+python cities.py
+python unis.py
+python crime.py
+python dsu.py
+python prices.py
+python rent.py
+python coords.py       # lat/lon from openstreetmap, for the map
+python run_sql.py ../sql/schema.sql
+python load_db.py
+python run_sql.py ../sql/city_metrics.sql
+python run_sql.py ../sql/index.sql
+python run_sql.py ../sql/checks.sql
+python run_sql.py ../sql/best_value.sql
+python export.py
 ```
 
 Files you have to download by hand:
