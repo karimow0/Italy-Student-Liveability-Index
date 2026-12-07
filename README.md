@@ -19,6 +19,18 @@ I compared **68 cities** (every city with at least 10 in-person degree courses a
 5. **With the student visa minimum (€10,179.85/year) you can live in 41 of 68 cities**, but not in Milan, Rome, Bologna, Florence or Venice.
 6. **Scholarships (DSU) don't really make the difference anymore.** In 2024/25 almost 100% of eligible students actually got the grant, in every region (before the PNRR money a lot of them were "idonei non beneficiari"). What really changes between regions is the chance to get a **dorm place**: 17% in Campania vs 69% in Trentino.
 
+## So where should you go? (my recomendations)
+
+It depends what kind of student you are, so here is what I would tell a friend:
+
+- **Tight budget**: Camerino, Catania, L'Aquila, Rende or Messina. All of them are under €8,500 a year and they are the top 5 for the budget profile. If you get the DSU grant (min €7,171 for students from out of town) it covers almost the whole year there.
+- **You want a big uni with lot of english courses**: Padova (42 english degrees), Turin (33) or Trento (23), all around €10,100-10,700 a year. If safety matters to you pick Trento, its much safer than the other two.
+- **Something in the middle**: Bari (14 english degrees) and Ancona (10). Still under €9,400 a year and both are "best value" cities.
+- **You need a dorm place**: look at Trentino (69% of eligible students get one), Calabria (65%) and Puglia (60%). Dont count on a dorm in Campania, Lazio or Sicily, there its less then 1 in 5.
+- **Milan, Rome or Bologna**: only if your course is really only there. Plan €12,000-15,600 a year, thats above the visa minimum, and together with Florence and Venice they have the most street crime in my data (but read the limitations, tourists make this worse).
+
+And always check the regional call (bando) of the year, the rules and amounts change.
+
 ## Dashboard
 
 3 pages, all on [Tableau Public](https://public.tableau.com/app/profile/oiatullokh.karimov/viz/ItalyStudentLivabilityIndex/FindyourCity):
