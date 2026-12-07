@@ -1,0 +1,90 @@
+uni_code,uni_name,short_name,uni_kind,uni_type,hq_city,students,intl_students,avg_fee_paying
+00101,Università degli studi di Torino,Torino,Università,Public,TORINO,81152,4475,1406.96
+00102,Politecnico di Torino,Torino Politecnico,Politecnico,Public,TORINO,37246,8131,1504.95
+00201,"Università degli studi del Piemonte orientale ""Amedeo Avogadro""",Piemonte Orientale,Università,Public,VERCELLI,15160,2129,1590.48
+00401,Università di Scienze Gastronomiche,Bra Scienze Gastronomiche,Università,Private,BRA - FRAZ. POLLENZO,282,72,13161.46
+00701,Università della Valle d'Aosta,Aosta,Università,Private,AOSTA,1160,60,1518.18
+01001,Università degli studi di Genova,Genova,Università,Public,GENOVA,32921,3102,1781.74
+01201,"Università ""Carlo Cattaneo"" (LIUC)",Castellanza LIUC,Università,Private,CASTELLANZA,2240,44,7271.87
+01202,Università degli studi dell' Insubria,Insubria,Università,Public,VARESE,11400,505,2378.49
+01501,Università degli studi di Milano,Milano,Università,Public,MILANO,57615,4393,2058.18
+01502,Politecnico di Milano,Milano Politecnico,Politecnico,Public,MILANO,49141,8327,2509.83
+01503,Università commerciale Luigi Bocconi di Milano,Milano Bocconi,Università,Private,MILANO,14075,4362,14930.76
+01504,"Università Cattolica del ""Sacro Cuore""",Milano Cattolica,Università,Private,MILANO,41716,2196,7220.3
+01505,Libera Università di Lingue e Comunicazione (IULM),Milano IULM,Università,Private,MILANO,7682,545,7151.78
+01508,"Libera Università, Vita-Salute San Raffaele di Milano",Milano San Raffaele,Università,Private,MILANO,6515,519,13923.4
+01509,Università degli studi di Milano-Bicocca,Milano Bicocca,Università,Public,MILANO,35293,1284,1698.2
+01510,Humanitas University,Rozzano (MI) Humanitas University,Università,Private,PIEVE EMANUELE,2479,700,13276.28
+01601,Università degli studi di Bergamo,Bergamo,Università,Public,BERGAMO,19150,1047,1210.91
+01701,Università degli studi di Brescia,Brescia,Università,Public,BRESCIA,17402,793,1642.07
+01801,Università degli studi di Pavia,Pavia,Università,Public,PAVIA,27096,3642,2045.05
+01802,Istituto universitario di studi superiori di Pavia,Pavia IUSS,Scuola Superiore ad Ordinamento Speciale,Public,PAVIA,,,
+02101,Libera Università di Bolzano,Bolzano,Università,Private,BOLZANO,3493,585,1217.58
+02201,Università degli studi di Trento,Trento,Università,Public,TRENTO,17350,868,1571.61
+02301,Università degli studi di Verona,Verona,Università,Public,VERONA,26847,1049,1431.06
+02701,Università Ca' Foscari Venezia,Ca' Foscari Venezia,Università,Public,VENEZIA,18900,1739,1946.56
+02702,Università Iuav di Venezia,Venezia Iuav,Università,Public,VENEZIA,4951,375,2297.01
+02801,Università degli studi di Padova,Padova,Università,Public,PADOVA,73812,6623,2096.92
+03001,Università degli studi di Udine,Udine,Università,Public,UDINE,15179,708,1707.05
+03201,Università degli studi di Trieste,Trieste,Università,Public,TRIESTE,17424,1885,1670.32
+03202,Scuola internazionale superiore di studi avanzati di Trieste,Trieste SISSA,Scuola Superiore ad Ordinamento Speciale,Public,TRIESTE,,,
+03401,Università degli studi di Parma,Parma,Università,Public,PARMA,31708,2272,1501.41
+03601,Università degli studi di Modena e Reggio Emilia,Modena e Reggio Emilia,Università,Public,MODENA,26015,1082,1600.52
+03701,Università degli studi di Bologna,Bologna,Università,Public,BOLOGNA,85484,9316,1831.44
+03801,Università degli studi di Ferrara,Ferrara,Università,Public,FERRARA,27680,1185,1424.13
+04101,"Università degli studi ""Carlo Bo"" di Urbino",Urbino,Università,Public,URBINO,13427,829,1530.49
+04201,Università Politecnica delle Marche - Ancona,Marche,Università,Public,ANCONA,16904,2038,1352.47
+04301,Università degli studi di Macerata,Macerata,Università,Public,MACERATA,9178,448,1037.31
+04302,Università degli studi di Camerino,Camerino,Università,Public,CAMERINO,6125,1082,1395.98
+04601,Scuola IMT Alti Studi di Lucca,Lucca IMT,Scuola Superiore ad Ordinamento Speciale,Public,LUCCA,,,
+04801,Università degli studi di Firenze,Firenze,Università,Public,FIRENZE,57728,4935,1380.14
+05001,Università di Pisa,Pisa,Università,Public,PISA,45046,3596,1534.21
+05002,Scuola normale superiore di Pisa,Pisa Normale,Scuola Superiore ad Ordinamento Speciale,Public,PISA,,,
+05003,"Scuola superiore di studi universitari e perfezionamento ""S. Anna"" di Pisa",Pisa S.Anna,Scuola Superiore ad Ordinamento Speciale,Public,PISA,,,
+05201,Università degli studi di Siena,Siena,Università,Public,SIENA,14765,1756,1598.88
+05202,Università per stranieri di Siena,Siena Stranieri,Università,Public,SIENA,1441,269,1370.68
+05401,Università degli studi di Perugia,Perugia,Università,Public,PERUGIA,30177,1432,1262.77
+05403,Università per stranieri di Perugia,Perugia Stranieri,Università,Public,PERUGIA,1126,630,914.21
+05601,Università degli Studi della Tuscia,Tuscia,Università,Public,VITERBO,8119,1154,1019.27
+05801,Università degli studi di Roma La Sapienza,Roma La Sapienza,Università,Public,ROMA,114115,8664,1460.37
+05802,Università degli studi di Roma Tor Vergata,Roma Tor Vergata,Università,Public,ROMA,31254,2958,1684.74
+05803,Libera Università Maria SS.Assunta - (LUMSA) di Roma,Roma LUMSA,Università,Private,ROMA,9740,420,4563.6
+05805,Luiss - Libera Università internazionale degli studi sociali Guido Carli di Roma,Roma Luiss,Università,Private,ROMA,11844,1608,11958.65
+05806,"Università degli studi di Roma ""Foro Italico""",Roma Foro Italico,Università,Public,ROMA,2496,46,1211.22
+05807,Università degli studi Roma Tre,Roma Tre,Università,Public,ROMA,36794,1253,1149.04
+05808,Università Campus Bio-Medico di Roma,Roma Biomedico,Università,Private,ROMA,3525,173,10292.27
+05809,Università degli Studi Internazionali di Roma – UNINT,Roma UNINT,Università,Private,ROMA,1149,29,5898.55
+05812,Università Europea di Roma,Roma Europea,Università,Private,ROMA,2689,52,5301.25
+05817,Link Campus University di Roma,Roma Link Campus,Università,Private,ROMA,2797,126,9660.38
+05818,Saint Camillus International University of Health,Roma Saint Camillus,Università,Private,ROMA,4449,1054,13954.53
+05819,Centro Alti Studi per la Difesa (CASD) di Roma,Roma - CASD,Scuola Superiore ad Ordinamento Speciale,Public,ROMA,,,
+06001,Università degli Studi di Cassino e del Lazio Meridionale,Cassino,Università,Public,CASSINO,8153,2379,1165.98
+06201,Università degli Studi del Sannio,Sannio,Università,Public,BENEVENTO,3877,40,1352.2
+06301,Università degli studi di Napoli Federico II,Napoli Federico II,Università,Public,NAPOLI,72343,1678,1513.4
+06302,Università degli studi di Napoli - Parthenope,Napoli Parthenope,Università,Public,NAPOLI,16018,525,1490.77
+06303,Università degli studi L'Orientale di Napoli,Napoli L'Orientale,Università,Public,NAPOLI,8141,79,744.77
+06304,Università degli studi Suor Orsola Benincasa di Napoli,Napoli Benincasa,Università,Private,NAPOLI,9213,13,3204.94
+06306,"Università degli studi della Campania ""Luigi Vanvitelli""",Napoli Vanvitelli,Università,Public,CASERTA,23835,834,2054.26
+06308,Scuola Superiore Meridionale di Napoli,Napoli Meridionale,Scuola Superiore ad Ordinamento Speciale,Public,NAPOLI,,,
+06501,Università degli studi di Salerno,Salerno,Università,Public,FISCIANO - SALERNO,33036,314,1179.61
+06601,Università degli studi di L'Aquila,L'Aquila,Università,Public,L'AQUILA,17007,745,717.18
+06603,Gran Sasso Science Institute - Scuola di dottorato internazionale dell'Aquila,L'Aquila GSSI,Scuola Superiore ad Ordinamento Speciale,Public,L'AQUILA,,,
+06701,Università degli studi di Teramo,Teramo,Università,Public,TERAMO,4905,521,1315.66
+06901,Università degli studi Gabriele D'Annunzio di Chieti e Pescara,Chieti e Pescara,Università,Public,CHIETI SCALO,21015,392,1152.97
+07001,Università degli studi del Molise,Molise,Università,Public,CAMPOBASSO,7135,53,1314.12
+07101,Università degli studi di Foggia,Foggia,Università,Public,FOGGIA,14175,152,1017.89
+07201,Università degli studi di Bari,Bari,Università,Public,BARI,40763,765,1368.35
+07202,Politecnico di Bari,Bari Politecnico,Politecnico,Public,BARI,11333,103,1068.17
+07203,"Libera Università Mediterranea ""Giuseppe Degennaro""",Casamassima – LUM G. Degennaro,Università,Private,CASAMASSIMA,2575,10,7749.4
+07501,Università del Salento,Salento,Università,Public,LECCE,20226,382,1249.28
+07601,Università degli studi della Basilicata,Basilicata,Università,Public,POTENZA,5441,34,1131.95
+07801,Università della Calabria,Calabria,Università,Public,ARCAVACATA DI RENDE,24686,742,1054.69
+07901,Università degli studi di Catanzaro - Magna Grecia,Catanzaro,Università,Public,CATANZARO,12309,276,1171.62
+08001,Università degli studi Mediterranea di Reggio Calabria,Reggio Calabria,Università,Public,REGGIO CALABRIA,5574,50,1198.26
+08003,"Università per stranieri ""Dante Alighieri"" di Reggio Calabria",Reggio Calabria - Dante Alighieri,Università,Private,REGGIO CALABRIA,192,27,1010.05
+08201,Università degli studi di Palermo,Palermo,Università,Public,PALERMO,46425,1100,1384.64
+08301,Università degli studi di Messina,Messina,Università,Public,MESSINA,26792,4005,1041.91
+08601,"Libera Università della Sicilia Centrale ""KORE"" di Enna",Enna KORE,Università,Private,ENNA BASSA,6223,23,4688.73
+08701,Università degli studi di Catania,Catania,Università,Public,CATANIA,39681,566,995.49
+09001,Università degli studi di Sassari,Sassari,Università,Public,SASSARI,12183,359,822.77
+09201,Università degli studi di Cagliari,Cagliari,Università,Public,CAGLIARI,25922,403,1337.06

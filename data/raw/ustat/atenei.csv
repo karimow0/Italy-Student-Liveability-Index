@@ -1,0 +1,113 @@
+﻿COD_Ateneo;NomeEsteso;NomeOperativo;Status;Descrizione;StataleLibera;Indirizzo;CITTA;PROVINCIA;REGIONE;NOME_REGIONE_MACRO
+00101;Università degli studi di Torino;Torino;A;Università;S;Via Verdi, 8;TORINO;TORINO;PIEMONTE;NORD-OVEST
+00102;Politecnico di Torino;Torino Politecnico;A;Politecnico;S;Corso Duca degli Abruzzi, 24;TORINO;TORINO;PIEMONTE;NORD-OVEST
+00103;Istituto Superiore di Educazione Fisica di Torino;Torino ISEF;M;ISEF;L;;;TORINO;PIEMONTE;NORD-OVEST
+00201;"Università degli studi del Piemonte orientale ""Amedeo Avogadro""";Piemonte Orientale;A;Università;S;Via Duomo, 6;VERCELLI;VERCELLI;PIEMONTE;NORD-OVEST
+00401;Università di Scienze Gastronomiche;Bra Scienze Gastronomiche;A;Università;L;P.zza Vittorio Emanuele, 9;BRA - FRAZ. POLLENZO;CUNEO;PIEMONTE;NORD-OVEST
+00701;Università della Valle d'Aosta;Aosta;A;Università;L;Strada Cappuccini, 2A;AOSTA;AOSTA;VALLE D'AOSTA;NORD-OVEST
+01001;Università degli studi di Genova;Genova;A;Università;S;Via Balbi, 5;GENOVA;GENOVA;LIGURIA;NORD-OVEST
+01201;"Università ""Carlo Cattaneo"" (LIUC)";Castellanza LIUC;A;Università;L;Corso Matteotti, 22;CASTELLANZA;VARESE;LOMBARDIA;NORD-OVEST
+01202;Università degli studi dell' Insubria;Insubria;A;Università;S;Via Ravasi, 2;VARESE;VARESE;LOMBARDIA;NORD-OVEST
+01301;"Università telematica ""e-Campus"" di Novedrate (CO)";Novedrate e-Campus - telematica;A;Universita Telematica;L;Via Isimbardi, 10;NOVEDRATE;COMO;LOMBARDIA;NORD-OVEST
+01501;Università degli studi di Milano;Milano;A;Università;S;Via Festa del Perdono, 7;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01502;Politecnico di Milano;Milano Politecnico;A;Politecnico;S;Piazza Leonardo da Vinci, 32;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01503;Università commerciale Luigi Bocconi di Milano;Milano Bocconi;A;Università;L;Via Sarfatti, 25;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01504;"Università Cattolica del ""Sacro Cuore""";Milano Cattolica;A;Università;L;Largo Gemelli, 1;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01505;Libera Università di Lingue e Comunicazione (IULM);Milano IULM;A;Università;L;Via Carlo Bo, 1;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01506;Istituto Superiore di Educazione Fisica di Milano;Milano ISEF;M;ISEF;L;;;MILANO;LOMBARDIA;NORD-OVEST
+01507;Istituto Superiore di Educazione Fisica della Lombardia;Milano ISEF Lombardia;M;ISEF;L;;;MILANO;LOMBARDIA;NORD-OVEST
+01508;Libera Università, Vita-Salute San Raffaele di Milano;Milano San Raffaele;A;Università;L;Via Olgettina, 58;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01509;Università degli studi di Milano-Bicocca;Milano Bicocca;A;Università;S;Piazza dell' Ateneo Nuovo, 1;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01510;Humanitas University;Rozzano (MI) Humanitas University;A;Università;L;Via Rita Levi Montalcini, 4;PIEVE EMANUELE;MILANO;LOMBARDIA;NORD-OVEST
+01511;Istituto di Ricerche Farmacologiche Mario Negri - IRCCS;Milano - Mario Negri;A;Ente di Ricerca;L;Via Mario Negri, 2;MILANO;MILANO;LOMBARDIA;NORD-OVEST
+01601;Università degli studi di Bergamo;Bergamo;A;Università;S;Via Salvecchio, 19;BERGAMO;BERGAMO;LOMBARDIA;NORD-OVEST
+01701;Università degli studi di Brescia;Brescia;A;Università;S;Piazza del Mercato, 15;BRESCIA;BRESCIA;LOMBARDIA;NORD-OVEST
+01801;Università degli studi di Pavia;Pavia;A;Università;S;Corso Strada Nuova, 65;PAVIA;PAVIA;LOMBARDIA;NORD-OVEST
+01802;Istituto universitario di studi superiori di Pavia;Pavia IUSS;A;Scuola Superiore ad Ordinamento Speciale;S;Palazzo del Broletto – P.zza della Vittoria;PAVIA;PAVIA;LOMBARDIA;NORD-OVEST
+02101;Libera Università di Bolzano;Bolzano;A;Università;L;Piazza Università 1;BOLZANO;BOLZANO;Provincia autonoma di BOLZANO;NORD-EST
+02201;Università degli studi di Trento;Trento;A;Università;S;Via Calepina, 14;TRENTO;TRENTO;Provincia autonoma di TRENTO;NORD-EST
+02301;Università degli studi di Verona;Verona;A;Università;S;Via dell'Artigliere, 8 Pal. Giuliari;VERONA;VERONA;VENETO;NORD-EST
+02701;Università Ca' Foscari Venezia;Ca' Foscari Venezia;A;Università;S;Sestiere di Dorsoduro, 3246 Ca' Foscari;VENEZIA;VENEZIA;VENETO;NORD-EST
+02702;Università Iuav di Venezia;Venezia Iuav;A;Università;S;Sestiere di Santa Croce, 191 Tolentini;VENEZIA;VENEZIA;VENETO;NORD-EST
+02801;Università degli studi di Padova;Padova;A;Università;S;Via 8 Febbraio, 2;PADOVA;PADOVA;VENETO;NORD-EST
+03001;Università degli studi di Udine;Udine;A;Università;S;Via Palladio, 8;UDINE;UDINE;FRIULI VENEZIA GIULIA;NORD-EST
+03201;Università degli studi di Trieste;Trieste;A;Università;S;Piazzale Europa, 1;TRIESTE;TRIESTE;FRIULI VENEZIA GIULIA;NORD-EST
+03202;Scuola internazionale superiore di studi avanzati di Trieste;Trieste SISSA;A;Scuola Superiore ad Ordinamento Speciale;S;Via Bonomea, 265;TRIESTE;TRIESTE;FRIULI VENEZIA GIULIA;NORD-EST
+03401;Università degli studi di Parma;Parma;A;Università;S;Via Universita', 12;PARMA;PARMA;EMILIA ROMAGNA;NORD-EST
+03601;Università degli studi di Modena e Reggio Emilia;Modena e Reggio Emilia;A;Università;S;Via Universita', 4;MODENA;MODENA;EMILIA ROMAGNA;NORD-EST
+03701;Università degli studi di Bologna;Bologna;A;Università;S;Via Zamboni, 33;BOLOGNA;BOLOGNA;EMILIA ROMAGNA;NORD-EST
+03702;Istituto Superiore di Educazione Fisica di Bologna;Bologna ISEF;M;ISEF;L;;;BOLOGNA;EMILIA ROMAGNA;NORD-EST
+03801;Università degli studi di Ferrara;Ferrara;A;Università;S;Ex Convento di S.Lucia-v.Ariosto 35;FERRARA;FERRARA;EMILIA ROMAGNA;NORD-EST
+04101;"Università degli studi ""Carlo Bo"" di Urbino";Urbino;A;Università;S;Via A. Saffi, 2;URBINO;PESARO E URBINO;MARCHE;CENTRO
+04102;Istituto Superiore di Educazione Fisica di Urbino;Urbino ISEF;M;ISEF;L;;;PESARO E URBINO;MARCHE;CENTRO
+04201;Università Politecnica delle Marche - Ancona;Marche;A;Università;S;P.zza Roma, 22;ANCONA;ANCONA;MARCHE;CENTRO
+04301;Università degli studi di Macerata;Macerata;A;Università;S;Piaggia dell'Universita', 11;MACERATA;MACERATA;MARCHE;CENTRO
+04302;Università degli studi di Camerino;Camerino;A;Università;S;Piazza Cavour 19/f;CAMERINO;MACERATA;MARCHE;CENTRO
+04601;Scuola IMT Alti Studi di Lucca;Lucca IMT;A;Scuola Superiore ad Ordinamento Speciale;S;Piazza S. Ponziano,6;LUCCA;LUCCA;TOSCANA;CENTRO
+04801;Università degli studi di Firenze;Firenze;A;Università;S;P.zza S. Marco, 4;FIRENZE;FIRENZE;TOSCANA;CENTRO
+04802;Istituto Superiore di Educazione Fisica di Firenze;Firenze ISEF;M;ISEF;L;;;FIRENZE;TOSCANA;CENTRO
+04803;Istituto Italiano di Scienze Umane di Firenze;Firenze - Istituto Italiano di Scienze Umane;M;Scuola Superiore ad Ordinamento Speciale;S;;;FIRENZE;TOSCANA;CENTRO
+04804;"Università telematica ""Italian University line"" di Firenze";Firenze IUL - telematica;A;Universita Telematica;L;Via M. Buonarroti, 10;FIRENZE;FIRENZE;TOSCANA;CENTRO
+05001;Università di Pisa;Pisa;A;Università;S;Lungarno Pacinotti, 43/44;PISA;PISA;TOSCANA;CENTRO
+05002;Scuola normale superiore di Pisa;Pisa Normale;A;Scuola Superiore ad Ordinamento Speciale;S;P.zza dei Cavalieri, 7;PISA;PISA;TOSCANA;CENTRO
+05003;"Scuola superiore di studi universitari e perfezionamento ""S. Anna"" di Pisa";Pisa S.Anna;A;Scuola Superiore ad Ordinamento Speciale;S;P.zza Martiri della Libertà, 33;PISA;PISA;TOSCANA;CENTRO
+05201;Università degli studi di Siena;Siena;A;Università;S;Via Banchi di Sotto, 55;SIENA;SIENA;TOSCANA;CENTRO
+05202;Università per stranieri di Siena;Siena Stranieri;A;Università;S;Piazza Rosselli, 27-28;SIENA;SIENA;TOSCANA;CENTRO
+05401;Università degli studi di Perugia;Perugia;A;Università;S;P.zza dell' Universita', 1;PERUGIA;PERUGIA;UMBRIA;CENTRO
+05402;Istituto Superiore di Educazione Fisica di Perugia;Perugia ISEF;M;ISEF;L;;;PERUGIA;UMBRIA;CENTRO
+05403;Università per stranieri di Perugia;Perugia Stranieri;A;Università;S;P.zza Fortebraccio, 4 Palazzo Gallenga;PERUGIA;PERUGIA;UMBRIA;CENTRO
+05601;Università degli Studi della Tuscia;Tuscia;A;Università;S;Via S.Maria in Gradi, 4;VITERBO;VITERBO;LAZIO;CENTRO
+05801;Università degli studi di Roma La Sapienza;Roma La Sapienza;A;Università;S;P.zza Aldo Moro, 5;ROMA;ROMA;LAZIO;CENTRO
+05802;Università degli studi di Roma Tor Vergata;Roma Tor Vergata;A;Università;S;Via Cracovia n. 50;ROMA;ROMA;LAZIO;CENTRO
+05803;Libera Università Maria SS.Assunta - (LUMSA) di Roma;Roma LUMSA;A;Università;L;Via della Traspontina, 21;ROMA;ROMA;LAZIO;CENTRO
+05805;Luiss - Libera Università internazionale degli studi sociali Guido Carli di Roma;Roma Luiss;A;Università;L;Viale Pola, 12;ROMA;ROMA;LAZIO;CENTRO
+05806;"Università degli studi di Roma ""Foro Italico""";Roma Foro Italico;A;Università;S;Piazza Lauro de Bosis, 15;ROMA;ROMA;LAZIO;CENTRO
+05807;Università degli studi Roma Tre;Roma Tre;A;Università;S;Via Ostiense, 133;ROMA;ROMA;LAZIO;CENTRO
+05808;Università Campus Bio-Medico di Roma;Roma Biomedico;A;Università;L;Via Alvaro del Portillo, 21;ROMA;ROMA;LAZIO;CENTRO
+05809;Università degli Studi Internazionali di Roma – UNINT;Roma UNINT;A;Università;L;Via Cristoforo Colombo, 200;ROMA;ROMA;LAZIO;CENTRO
+05810;Università telematica Guglielmo Marconi di Roma;Roma Marconi - telematica;A;Universita Telematica;L;via Plinio, 44;ROMA;ROMA;LAZIO;CENTRO
+05811;Università telematica Unitelma Sapienza di Roma;Roma UNITELMA - telematica;A;Universita Telematica;L;Piazza Sassari, 4;ROMA;ROMA;LAZIO;CENTRO
+05812;Università Europea di Roma;Roma Europea;A;Università;L;Via degli Aldobrandeschi, 190;ROMA;ROMA;LAZIO;CENTRO
+05813;Università telematica internazionale UNINETTUNO di Roma;Roma UNINETTUNO - telematica;A;Universita Telematica;L;Corso Vittorio Emanuele II, 39;ROMA;ROMA;LAZIO;CENTRO
+05814;Universitas telematica Mercatorum di Roma;Roma  Mercatorum - telematica;A;Universita Telematica;L;Piazza Mattei, 10;ROMA;ROMA;LAZIO;CENTRO
+05815;Università telematica Niccolò Cusano di Roma;Roma UNICUSANO - telematica;A;Universita Telematica;L;Via Don Carlo Gnocchi, 3;ROMA;ROMA;LAZIO;CENTRO
+05816;"Università telematica ""San Raffaele"" di Roma - già ""UNITEL""";Roma San Raffaele - telematica;A;Universita Telematica;L;Via di Val Cannuta, 247;ROMA;ROMA;LAZIO;CENTRO
+05817;Link Campus University di Roma;Roma Link Campus;A;Università;L;via del Casale di San Pio n. 44;ROMA;ROMA;LAZIO;CENTRO
+05818;Saint Camillus International University of Health;Roma Saint Camillus;A;Università;L;via di S.Alessandro 8;ROMA;ROMA;LAZIO;CENTRO
+05819;Centro Alti Studi per la Difesa (CASD) di Roma;Roma - CASD;A;Scuola Superiore ad Ordinamento Speciale;S;P.zza della Rovere, 83;ROMA;ROMA;LAZIO;CENTRO
+06001;Università degli Studi di Cassino e del Lazio Meridionale;Cassino;A;Università;S;Viale dell'Università-Rettorato CampusUniversitario - località Folcara;CASSINO;FROSINONE;LAZIO;CENTRO
+06201;Università degli Studi del Sannio;Sannio;A;Università;S;Piazza Guerrazzi, 1;BENEVENTO;BENEVENTO;CAMPANIA;SUD
+06202;"Università telematica ""Giustino Fortunato"" di Benevento";Benevento Giustino Fortunato - telematica;A;Universita Telematica;L;Viale R. Delcogliano, 12;BENEVENTO;BENEVENTO;CAMPANIA;SUD
+06301;Università degli studi di Napoli Federico II;Napoli Federico II;A;Università;S;C.so Umberto I, 40;NAPOLI;NAPOLI;CAMPANIA;SUD
+06302;Università degli studi di Napoli - Parthenope;Napoli Parthenope;A;Università;S;Via Amm.F. Acton, 38;NAPOLI;NAPOLI;CAMPANIA;SUD
+06303;Università degli studi L'Orientale di Napoli;Napoli L'Orientale;A;Università;S;Via Chiatamone, 61/62;NAPOLI;NAPOLI;CAMPANIA;SUD
+06304;Università degli studi Suor Orsola Benincasa di Napoli;Napoli Benincasa;A;Università;L;Via Suor Orsola, 10;NAPOLI;NAPOLI;CAMPANIA;SUD
+06305;Istituto Superiore di Educazione Fisica di Napoli;Napoli ISEF;M;ISEF;L;;;NAPOLI;CAMPANIA;SUD
+06306;"Università degli studi della Campania ""Luigi Vanvitelli""";Napoli Vanvitelli;A;Università;S;Viale Abramo Lincoln n.5;CASERTA;CASERTA;CAMPANIA;SUD
+06307;"Università telematica ""Pegaso"" di Napoli";Napoli Pegaso - telematica;A;Universita Telematica;L;Centro Direzionale, Isola F2;NAPOLI;NAPOLI;CAMPANIA;SUD
+06308;Scuola Superiore Meridionale di Napoli;Napoli Meridionale;A;Scuola Superiore ad Ordinamento Speciale;S;Via Mezzocannone, 4;NAPOLI;NAPOLI;CAMPANIA;SUD
+06501;Università degli studi di Salerno;Salerno;A;Università;S;Via Giovanni Paolo II, 132;FISCIANO - SALERNO;SALERNO;CAMPANIA;SUD
+06601;Università degli studi di L'Aquila;L'Aquila;A;Università;S;Palazzo Camponeschi, Piazza Santa Margherita 2;L'AQUILA;L'AQUILA;ABRUZZO;SUD
+06602;Istituto Superiore di Educazione Fisica di L'Aquila;L'Aquila ISEF;M;ISEF;L;;;L'AQUILA;ABRUZZO;SUD
+06603;Gran Sasso Science Institute - Scuola di dottorato internazionale dell'Aquila;L'Aquila GSSI;A;Scuola Superiore ad Ordinamento Speciale;S;Viale F. Crispi, 7;L'AQUILA;L'AQUILA;ABRUZZO;SUD
+06701;Università degli studi di Teramo;Teramo;A;Università;S;Via Renato Balzarini, 1 ;TERAMO;TERAMO;ABRUZZO;SUD
+06901;Università degli studi Gabriele D'Annunzio di Chieti e Pescara;Chieti e Pescara;A;Università;S;Via dei Vestini, 31 Campus Universitario;CHIETI SCALO;CHIETI;ABRUZZO;SUD
+06902;"Università telematica non statale ""Leonardo da Vinci"" di Torrevecchia Teatina (CH)";Torrevecchia Teatina Leonardo da Vinci - telematica;A;Universita Telematica;L;Piazza San Rocco, 2;TORREVECCHIA TEATINA;CHIETI;ABRUZZO;SUD
+07001;Università degli studi del Molise;Molise;A;Università;S;Via de Sanctis, s.n. II Edificio Polif.;CAMPOBASSO;CAMPOBASSO;MOLISE;SUD
+07101;Università degli studi di Foggia;Foggia;A;Università;S;Via Gramsci, 89/91;FOGGIA;FOGGIA;PUGLIA;SUD
+07201;Università degli studi di Bari;Bari;A;Università;S;P.zza Umberto I, 1 Palazzo Ateneo;BARI;BARI;PUGLIA;SUD
+07202;Politecnico di Bari;Bari Politecnico;A;Politecnico;S;Via Amendola, 126/B;BARI;BARI;PUGLIA;SUD
+07203;"Libera Università Mediterranea ""Giuseppe Degennaro""";Casamassima – LUM G. Degennaro;A;Università;L;S.S. 100 Km 18;CASAMASSIMA;BARI;PUGLIA;SUD
+07501;Università del Salento;Salento;A;Università;S;piazza Tancredi,7;LECCE;LECCE;PUGLIA;SUD
+07601;Università degli studi della Basilicata;Basilicata;A;Università;S;Via Nazario Sauro, 85;POTENZA;POTENZA;BASILICATA;SUD
+07801;Università della Calabria;Calabria;A;Università;S;Via Pietro Bucci;ARCAVACATA DI RENDE;COSENZA;CALABRIA;SUD
+07901;Università degli studi di Catanzaro - Magna Grecia;Catanzaro;A;Università;S;Viale Europa - Loc. GERMANETO;CATANZARO;CATANZARO;CALABRIA;SUD
+08001;Università degli studi Mediterranea di Reggio Calabria;Reggio Calabria;A;Università;S;Via dell'Universita' n. 25;REGGIO CALABRIA;REGGIO CALABRIA;CALABRIA;SUD
+08003;"Università per stranieri ""Dante Alighieri"" di Reggio Calabria";Reggio Calabria - Dante Alighieri;A;Università;L;Via Torrione, 95;REGGIO CALABRIA;REGGIO CALABRIA;CALABRIA;SUD
+08201;Università degli studi di Palermo;Palermo;A;Università;S;P.zza della Marina, 61 Pal. Steri;PALERMO;PALERMO;SICILIA;ISOLE
+08202;Istituto Superiore di Educazione Fisica di Palermo;Palermo ISEF;M;ISEF;L;;;PALERMO;SICILIA;ISOLE
+08301;Università degli studi di Messina;Messina;A;Università;S;P.zza S. Pugliatti, 1;MESSINA;MESSINA;SICILIA;ISOLE
+08601;"Libera Università della Sicilia Centrale ""KORE"" di Enna";Enna KORE;A;Università;L;Via delle Olimpiadi, 4;ENNA BASSA;ENNA;SICILIA;ISOLE
+08701;Università degli studi di Catania;Catania;A;Università;S;P.zza dell'Universita',2;CATANIA;CATANIA;SICILIA;ISOLE
+09001;Università degli studi di Sassari;Sassari;A;Università;S;P.zza dell'Universita', 21;SASSARI;SASSARI;SARDEGNA;ISOLE
+09201;Università degli studi di Cagliari;Cagliari;A;Università;S;Via Universita', 40;CAGLIARI;CAGLIARI;SARDEGNA;ISOLE

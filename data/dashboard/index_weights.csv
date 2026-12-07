@@ -1,0 +1,17 @@
+profile,dimension,weight
+academic_first,academic,0.55
+academic_first,cost,0.2
+academic_first,safety,0.15
+academic_first,support,0.1
+balanced,academic,0.3
+balanced,cost,0.4
+balanced,safety,0.2
+balanced,support,0.1
+budget,academic,0.15
+budget,cost,0.6
+budget,safety,0.15
+budget,support,0.1
+safety_first,academic,0.2
+safety_first,cost,0.25
+safety_first,safety,0.45
+safety_first,support,0.1

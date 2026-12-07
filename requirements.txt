@@ -1,0 +1,6 @@
+pandas
+openpyxl
+requests
+psycopg2-binary
+python-dotenv
+sqlparse

@@ -1,0 +1,69 @@
+city_name,region_name,rank_balanced,rank_budget,rank_safety_first,rank_academic_first,rank_spread
+Camerino,Marche,1,1,1,1,0
+Messina,Sicilia,2,5,3,3,3
+Rende,Calabria,3,4,2,5,3
+Catania,Sicilia,4,2,4,9,7
+L'Aquila,Abruzzo,5,3,15,8,12
+Ancona,Marche,6,17,6,2,15
+Palermo,Sicilia,7,8,9,14,7
+Cassino,Lazio,8,16,10,4,12
+Bari,Puglia,9,19,5,7,14
+Lecce,Puglia,10,11,8,25,17
+Perugia,Umbria,11,14,28,10,18
+Fisciano,Campania,12,6,16,37,31
+Rieti,Lazio,13,15,18,20,7
+Foggia,Puglia,14,7,7,52,45
+Teramo,Abruzzo,15,12,21,28,16
+Macerata,Marche,16,21,11,34,23
+Viterbo,Lazio,17,23,24,24,7
+Chieti,Abruzzo,18,10,20,48,38
+Benevento,Campania,19,9,13,55,46
+Sassari,Sardegna,20,22,12,45,33
+Trento,Trentino Alto Adige,21,34,22,6,28
+Campobasso,Molise,22,13,17,60,47
+Vercelli,Piemonte,23,25,23,33,10
+Caserta,Campania,24,24,25,40,16
+Forlì,Emilia Romagna,25,33,31,17,16
+Udine,Friuli Venezia Giulia,26,26,30,30,4
+Pescara,Abruzzo,27,20,19,58,39
+Aversa,Campania,28,18,26,59,41
+Cagliari,Sardegna,29,30,14,41,27
+Legnaro,Veneto,30,27,43,31,16
+Torino,Piemonte,31,37,51,13,38
+Rovereto,Trentino Alto Adige,32,29,27,44,17
+Pavia,Lombardia,33,43,44,11,33
+Genova,Liguria,34,41,41,18,23
+Napoli,Campania,35,40,35,23,17
+Trieste,Friuli Venezia Giulia,36,36,48,22,26
+Novara,Piemonte,37,28,38,53,25
+Dalmine,Lombardia,38,31,33,50,19
+Gorizia,Friuli Venezia Giulia,39,32,29,54,25
+Bolzano/Bozen,Trentino Alto Adige,40,54,32,12,42
+Siena,Toscana,41,51,39,15,36
+Padova,Veneto,42,48,49,16,33
+Bergamo,Lombardia,43,45,36,35,10
+Cremona,Lombardia,44,50,37,36,14
+Piacenza,Emilia Romagna,45,42,46,47,5
+Latina,Lazio,46,35,40,62,27
+Cesena,Emilia Romagna,47,46,42,49,7
+Pisa,Toscana,48,52,58,27,31
+Parma,Emilia Romagna,49,53,56,29,27
+Ferrara,Emilia Romagna,50,38,53,57,19
+Vicenza,Veneto,51,47,47,51,4
+Reggio nell'Emilia,Emilia Romagna,52,39,55,61,22
+Brescia,Lombardia,53,55,54,39,16
+Rovigo,Veneto,54,44,50,63,19
+Venezia,Veneto,55,59,62,26,36
+Bologna,Emilia Romagna,56,62,61,19,43
+Verona,Veneto,57,56,59,38,21
+Mantova,Lombardia,58,49,52,65,16
+Ravenna,Emilia Romagna,59,58,57,42,17
+Milano,Lombardia,60,66,63,21,45
+Rimini,Emilia Romagna,61,61,64,43,21
+Treviso,Veneto,62,57,45,64,19
+Roma,Lazio,63,68,67,32,36
+Firenze,Toscana,64,64,68,46,22
+Modena,Emilia Romagna,65,60,66,56,10
+Casamassima,Puglia,66,63,34,68,34
+Como,Lombardia,67,65,60,66,7
+Varese,Lombardia,68,67,65,67,3

@@ -205,3 +205,18 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- project stuff ---
+# my private notes (explanations for me, not for github)
+notes/
+# big istat files, the download script gets them again
+data/raw/istat/*.zip
+data/raw/istat/POSAS_2025_it_Comuni.csv
+data/raw/omi/*.zip
+# omi raw files are big (40MB+) and need a login anyway, the clean table is in data/clean/rent_quotes.csv
+data/raw/omi/**/*.csv
+.DS_Store
+
+# tableau temp/autosave files
+*.twbr
+~*.twbx

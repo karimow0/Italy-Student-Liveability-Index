@@ -1,0 +1,9 @@
+parameter,value,unit,academic_year,source
+isee_max,28339.88,EUR,2026/27,MUR Decreto Direttoriale n. 176 del 10-02-2026
+ispe_max,61608.48,EUR,2026/27,MUR Decreto Direttoriale n. 176 del 10-02-2026
+grant_min_out_of_town,7171.11,EUR/year,2026/27,MUR Decreto Direttoriale n. 175 del 10-02-2026 (studenti fuori sede)
+grant_min_commuter,4190.71,EUR/year,2026/27,MUR Decreto Direttoriale n. 175 del 10-02-2026 (studenti pendolari)
+grant_min_local,2890.16,EUR/year,2026/27,MUR Decreto Direttoriale n. 175 del 10-02-2026 (studenti in sede)
+visa_min_means,10179.85,EUR/year,2026/27,MUR-MAECI circolare studenti internazionali 2026/27-2027/28
+living_cost_base,450,EUR/month,2026/27,OUR ASSUMPTION - food+transport+phone+personal at italy avg prices (index 100). picked so avg rent + this ~ visa minimum
+room_size_m2,30,m2,2026/27,OUR ASSUMPTION - one room in a shared flat = ~90m2 flat / 3 people

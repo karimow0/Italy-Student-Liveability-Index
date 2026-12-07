@@ -1,0 +1,1822 @@
+city_id,field,degree_level,language,n_courses
+001272,Architecture & Civil Engineering,Bachelor (3 years),English,1
+001272,Architecture & Civil Engineering,Bachelor (3 years),Italian,4
+001272,Architecture & Civil Engineering,Bachelor (3 years),Mixed,1
+001272,Architecture & Civil Engineering,Master (2 years),English,1
+001272,Architecture & Civil Engineering,Master (2 years),Italian,1
+001272,Architecture & Civil Engineering,Master (2 years),Mixed,7
+001272,Art & Design,Bachelor (3 years),Italian,3
+001272,Art & Design,Master (2 years),Italian,2
+001272,Art & Design,Master (2 years),Mixed,1
+001272,Computer Science & ICT,Bachelor (3 years),Italian,1
+001272,Computer Science & ICT,Master (2 years),English,2
+001272,Computer Science & ICT,Master (2 years),Italian,1
+001272,Economics & Business,Bachelor (3 years),English,2
+001272,Economics & Business,Bachelor (3 years),Italian,4
+001272,Economics & Business,Bachelor (3 years),Mixed,1
+001272,Economics & Business,Master (2 years),English,4
+001272,Economics & Business,Master (2 years),Italian,6
+001272,Education,Bachelor (3 years),Italian,1
+001272,Education,Master (2 years),Italian,2
+001272,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,1
+001272,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,13
+001272,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,3
+001272,"Engineering (industrial, electronic, management)",Master (2 years),English,9
+001272,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+001272,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,10
+001272,Humanities,Bachelor (3 years),Italian,4
+001272,Humanities,Master (2 years),Italian,6
+001272,Humanities,Master (2 years),Mixed,1
+001272,Languages,Bachelor (3 years),Italian,3
+001272,Languages,Master (2 years),English,1
+001272,Languages,Master (2 years),Italian,6
+001272,Law,Bachelor (3 years),English,1
+001272,Law,Bachelor (3 years),Italian,1
+001272,Law,Single-cycle Master (5-6 years),Italian,1
+001272,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,18
+001272,"Medicine, Health & Pharmacy",Master (2 years),Italian,7
+001272,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+001272,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,7
+001272,"Politics, Social Sciences & Media",Master (2 years),English,3
+001272,"Politics, Social Sciences & Media",Master (2 years),Italian,12
+001272,Psychology,Bachelor (3 years),Italian,1
+001272,Psychology,Master (2 years),Italian,5
+001272,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,9
+001272,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,2
+001272,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,8
+001272,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,16
+001272,Sport Sciences,Bachelor (3 years),Italian,1
+001272,Sport Sciences,Master (2 years),Italian,1
+002158,Computer Science & ICT,Bachelor (3 years),Italian,1
+002158,Computer Science & ICT,Master (2 years),Italian,2
+002158,Economics & Business,Master (2 years),Italian,1
+002158,Humanities,Bachelor (3 years),Italian,2
+002158,Humanities,Master (2 years),Italian,2
+002158,Languages,Bachelor (3 years),Italian,1
+002158,Languages,Master (2 years),Italian,1
+002158,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+002158,"Politics, Social Sciences & Media",Master (2 years),English,1
+002158,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+002158,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,4
+002158,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+003106,Economics & Business,Bachelor (3 years),Italian,2
+003106,Economics & Business,Master (2 years),Mixed,2
+003106,Law,Single-cycle Master (5-6 years),Italian,1
+003106,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,5
+003106,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+003106,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+003106,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Mixed,1
+003106,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,1
+003106,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+003106,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+010025,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+010025,Architecture & Civil Engineering,Master (2 years),English,2
+010025,Architecture & Civil Engineering,Master (2 years),Italian,3
+010025,Architecture & Civil Engineering,Master (2 years),Mixed,1
+010025,Art & Design,Bachelor (3 years),Italian,2
+010025,Art & Design,Master (2 years),Italian,2
+010025,Computer Science & ICT,Bachelor (3 years),Italian,1
+010025,Computer Science & ICT,Master (2 years),English,1
+010025,Economics & Business,Bachelor (3 years),Italian,3
+010025,Economics & Business,Master (2 years),English,1
+010025,Economics & Business,Master (2 years),Italian,3
+010025,Education,Bachelor (3 years),Italian,1
+010025,Education,Master (2 years),Italian,1
+010025,Education,Single-cycle Master (5-6 years),Italian,1
+010025,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,8
+010025,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+010025,"Engineering (industrial, electronic, management)",Master (2 years),English,7
+010025,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+010025,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+010025,Humanities,Bachelor (3 years),Italian,3
+010025,Humanities,Master (2 years),Italian,5
+010025,Languages,Bachelor (3 years),Italian,2
+010025,Languages,Master (2 years),Italian,2
+010025,Law,Bachelor (3 years),Italian,1
+010025,Law,Single-cycle Master (5-6 years),Italian,1
+010025,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,21
+010025,"Medicine, Health & Pharmacy",Master (2 years),Italian,6
+010025,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+010025,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+010025,"Politics, Social Sciences & Media",Master (2 years),English,1
+010025,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+010025,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+010025,Psychology,Bachelor (3 years),Italian,1
+010025,Psychology,Master (2 years),Italian,1
+010025,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+010025,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,9
+010025,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,3
+010025,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,8
+010025,Sport Sciences,Master (2 years),Italian,1
+012133,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+012133,Architecture & Civil Engineering,Master (2 years),Italian,1
+012133,Computer Science & ICT,Bachelor (3 years),Italian,1
+012133,Computer Science & ICT,Master (2 years),English,1
+012133,Economics & Business,Bachelor (3 years),Italian,4
+012133,Economics & Business,Master (2 years),English,1
+012133,Economics & Business,Master (2 years),Italian,1
+012133,Humanities,Bachelor (3 years),Italian,1
+012133,Law,Single-cycle Master (5-6 years),Italian,1
+012133,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,8
+012133,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+012133,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+012133,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+012133,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+012133,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+012133,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+012133,Sport Sciences,Bachelor (3 years),Italian,1
+013075,Economics & Business,Bachelor (3 years),Italian,1
+013075,Economics & Business,Master (2 years),English,1
+013075,Languages,Bachelor (3 years),Italian,1
+013075,Languages,Master (2 years),Italian,2
+013075,Law,Single-cycle Master (5-6 years),Italian,1
+013075,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+013075,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+013075,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+013075,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+015146,Agriculture & Veterinary,Bachelor (3 years),Italian,6
+015146,Agriculture & Veterinary,Master (2 years),English,2
+015146,Agriculture & Veterinary,Master (2 years),Italian,1
+015146,Agriculture & Veterinary,Master (2 years),Mixed,2
+015146,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+015146,Architecture & Civil Engineering,Bachelor (3 years),Mixed,2
+015146,Architecture & Civil Engineering,Master (2 years),English,3
+015146,Architecture & Civil Engineering,Master (2 years),Italian,1
+015146,Architecture & Civil Engineering,Master (2 years),Mixed,4
+015146,Art & Design,Bachelor (3 years),English,1
+015146,Art & Design,Bachelor (3 years),Italian,8
+015146,Art & Design,Master (2 years),English,4
+015146,Art & Design,Master (2 years),Italian,5
+015146,Art & Design,Master (2 years),Mixed,4
+015146,Computer Science & ICT,Bachelor (3 years),Italian,5
+015146,Computer Science & ICT,Master (2 years),English,6
+015146,Computer Science & ICT,Master (2 years),Italian,4
+015146,Economics & Business,Bachelor (3 years),English,8
+015146,Economics & Business,Bachelor (3 years),Italian,14
+015146,Economics & Business,Bachelor (3 years),Mixed,1
+015146,Economics & Business,Master (2 years),English,20
+015146,Economics & Business,Master (2 years),Italian,11
+015146,Economics & Business,Master (2 years),Mixed,3
+015146,Education,Bachelor (3 years),Italian,2
+015146,Education,Master (2 years),Italian,6
+015146,Education,Single-cycle Master (5-6 years),Italian,2
+015146,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,17
+015146,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+015146,"Engineering (industrial, electronic, management)",Master (2 years),English,19
+015146,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,2
+015146,Humanities,Bachelor (3 years),Italian,5
+015146,Humanities,Master (2 years),English,2
+015146,Humanities,Master (2 years),Italian,8
+015146,Humanities,Master (2 years),Mixed,1
+015146,Languages,Bachelor (3 years),Italian,5
+015146,Languages,Master (2 years),English,1
+015146,Languages,Master (2 years),Italian,3
+015146,Languages,Master (2 years),Mixed,2
+015146,Law,Bachelor (3 years),English,1
+015146,Law,Bachelor (3 years),Italian,3
+015146,Law,Master (2 years),English,1
+015146,Law,Master (2 years),Italian,1
+015146,Law,Single-cycle Master (5-6 years),Italian,3
+015146,Law,Single-cycle Master (5-6 years),Mixed,1
+015146,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,30
+015146,"Medicine, Health & Pharmacy",Master (2 years),Italian,12
+015146,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,2
+015146,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,6
+015146,"Politics, Social Sciences & Media",Bachelor (3 years),English,2
+015146,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,14
+015146,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,5
+015146,"Politics, Social Sciences & Media",Master (2 years),English,10
+015146,"Politics, Social Sciences & Media",Master (2 years),Italian,13
+015146,"Politics, Social Sciences & Media",Master (2 years),Mixed,5
+015146,Psychology,Bachelor (3 years),Italian,3
+015146,Psychology,Master (2 years),English,2
+015146,Psychology,Master (2 years),Italian,10
+015146,Psychology,Master (2 years),Mixed,1
+015146,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,2
+015146,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,24
+015146,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,1
+015146,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,21
+015146,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,13
+015146,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,7
+015146,Sport Sciences,Bachelor (3 years),Italian,2
+015146,Sport Sciences,Master (2 years),Italian,2
+016024,Architecture & Civil Engineering,Master (2 years),Italian,1
+016024,Economics & Business,Bachelor (3 years),Italian,1
+016024,Economics & Business,Bachelor (3 years),Mixed,1
+016024,Economics & Business,Master (2 years),English,5
+016024,Economics & Business,Master (2 years),Italian,3
+016024,Education,Bachelor (3 years),Italian,1
+016024,Education,Master (2 years),Italian,1
+016024,Education,Single-cycle Master (5-6 years),Italian,1
+016024,Humanities,Bachelor (3 years),Italian,2
+016024,Humanities,Master (2 years),English,1
+016024,Humanities,Master (2 years),Italian,2
+016024,Languages,Bachelor (3 years),Italian,1
+016024,Languages,Master (2 years),Italian,2
+016024,Law,Bachelor (3 years),Italian,1
+016024,Law,Single-cycle Master (5-6 years),Italian,2
+016024,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,5
+016024,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+016024,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+016024,"Politics, Social Sciences & Media",Master (2 years),Italian,6
+016024,Psychology,Bachelor (3 years),Italian,1
+016024,Psychology,Master (2 years),Mixed,1
+016024,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+016024,Sport Sciences,Bachelor (3 years),Italian,1
+016024,Sport Sciences,Master (2 years),Italian,1
+016091,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+016091,Architecture & Civil Engineering,Master (2 years),Italian,1
+016091,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,6
+016091,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+016091,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+016091,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+017029,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+017029,Agriculture & Veterinary,Master (2 years),Italian,1
+017029,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+017029,Architecture & Civil Engineering,Master (2 years),English,1
+017029,Architecture & Civil Engineering,Master (2 years),Italian,2
+017029,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+017029,Art & Design,Bachelor (3 years),Italian,1
+017029,Computer Science & ICT,Master (2 years),English,2
+017029,Economics & Business,Bachelor (3 years),English,2
+017029,Economics & Business,Bachelor (3 years),Italian,4
+017029,Economics & Business,Master (2 years),Italian,3
+017029,Education,Bachelor (3 years),Italian,1
+017029,Education,Master (2 years),Italian,1
+017029,Education,Single-cycle Master (5-6 years),Italian,1
+017029,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,9
+017029,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+017029,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+017029,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,3
+017029,Humanities,Bachelor (3 years),Italian,1
+017029,Humanities,Master (2 years),Italian,1
+017029,Languages,Bachelor (3 years),Italian,1
+017029,Languages,Master (2 years),Mixed,1
+017029,Law,Bachelor (3 years),Italian,1
+017029,Law,Master (2 years),Italian,1
+017029,Law,Single-cycle Master (5-6 years),Italian,1
+017029,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,14
+017029,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+017029,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,3
+017029,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+017029,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,1
+017029,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+017029,Psychology,Bachelor (3 years),Italian,1
+017029,Psychology,Master (2 years),Italian,1
+017029,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,2
+017029,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+017029,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+017029,Sport Sciences,Bachelor (3 years),Italian,1
+018110,Agriculture & Veterinary,Master (2 years),English,1
+018110,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+018110,Architecture & Civil Engineering,Master (2 years),English,1
+018110,Architecture & Civil Engineering,Master (2 years),Mixed,2
+018110,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Mixed,1
+018110,Art & Design,Master (2 years),Italian,2
+018110,Computer Science & ICT,Bachelor (3 years),English,1
+018110,Economics & Business,Bachelor (3 years),Italian,3
+018110,Economics & Business,Master (2 years),English,3
+018110,Economics & Business,Master (2 years),Italian,2
+018110,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+018110,"Engineering (industrial, electronic, management)",Master (2 years),English,4
+018110,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+018110,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+018110,Humanities,Bachelor (3 years),Italian,2
+018110,Humanities,Master (2 years),English,1
+018110,Humanities,Master (2 years),Italian,4
+018110,Languages,Bachelor (3 years),Italian,1
+018110,Languages,Master (2 years),Italian,3
+018110,Law,Bachelor (3 years),Italian,2
+018110,Law,Master (2 years),Italian,1
+018110,Law,Single-cycle Master (5-6 years),Italian,1
+018110,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,15
+018110,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+018110,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+018110,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+018110,"Politics, Social Sciences & Media",Bachelor (3 years),English,1
+018110,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+018110,"Politics, Social Sciences & Media",Master (2 years),English,1
+018110,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+018110,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+018110,Psychology,Bachelor (3 years),Italian,1
+018110,Psychology,Master (2 years),English,1
+018110,Psychology,Master (2 years),Italian,1
+018110,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+018110,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,5
+018110,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,5
+018110,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,2
+018110,Sport Sciences,Bachelor (3 years),Italian,1
+019036,Agriculture & Veterinary,Bachelor (3 years),Mixed,1
+019036,Agriculture & Veterinary,Master (2 years),English,2
+019036,Art & Design,Bachelor (3 years),Italian,2
+019036,Art & Design,Master (2 years),Italian,2
+019036,Economics & Business,Bachelor (3 years),Mixed,1
+019036,Economics & Business,Master (2 years),Italian,1
+019036,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+019036,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+019036,Humanities,Bachelor (3 years),Italian,1
+019036,Humanities,Single-cycle Master (5-6 years),Italian,1
+019036,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,3
+019036,Psychology,Master (2 years),English,1
+020030,Architecture & Civil Engineering,Bachelor (3 years),Mixed,1
+020030,Architecture & Civil Engineering,Master (2 years),English,1
+020030,Economics & Business,Bachelor (3 years),Italian,1
+020030,Economics & Business,Master (2 years),Italian,1
+020030,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+020030,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,5
+020030,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+021008,Agriculture & Veterinary,Bachelor (3 years),Mixed,2
+021008,Agriculture & Veterinary,Master (2 years),English,3
+021008,Art & Design,Bachelor (3 years),Mixed,1
+021008,Art & Design,Master (2 years),English,2
+021008,Computer Science & ICT,Bachelor (3 years),Mixed,2
+021008,Computer Science & ICT,Master (2 years),English,3
+021008,Economics & Business,Bachelor (3 years),Mixed,2
+021008,Economics & Business,Master (2 years),English,1
+021008,Economics & Business,Master (2 years),Mixed,1
+021008,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,3
+021008,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+021008,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+021008,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+021008,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+021008,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+022161,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+022161,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,3
+022161,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+022161,Psychology,Bachelor (3 years),Italian,1
+022161,Psychology,Master (2 years),English,2
+022161,Psychology,Master (2 years),Italian,1
+022161,Sport Sciences,Bachelor (3 years),Italian,1
+022205,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+022205,Architecture & Civil Engineering,Master (2 years),Mixed,2
+022205,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+022205,Art & Design,Bachelor (3 years),Italian,1
+022205,Art & Design,Master (2 years),Italian,2
+022205,Computer Science & ICT,Bachelor (3 years),Italian,1
+022205,Computer Science & ICT,Master (2 years),English,2
+022205,Economics & Business,Bachelor (3 years),Italian,4
+022205,Economics & Business,Master (2 years),English,4
+022205,Economics & Business,Master (2 years),Italian,3
+022205,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+022205,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+022205,"Engineering (industrial, electronic, management)",Master (2 years),English,6
+022205,Humanities,Bachelor (3 years),Italian,2
+022205,Humanities,Master (2 years),Italian,3
+022205,Languages,Bachelor (3 years),Italian,1
+022205,Languages,Master (2 years),Italian,1
+022205,Languages,Master (2 years),Mixed,1
+022205,Law,Bachelor (3 years),English,1
+022205,Law,Master (2 years),English,1
+022205,Law,Single-cycle Master (5-6 years),Italian,1
+022205,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+022205,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+022205,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+022205,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+022205,"Politics, Social Sciences & Media",Master (2 years),English,4
+022205,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+022205,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+022205,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,2
+022205,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,1
+022205,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,5
+023091,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+023091,Agriculture & Veterinary,Master (2 years),English,1
+023091,Art & Design,Bachelor (3 years),Italian,1
+023091,Art & Design,Master (2 years),Italian,1
+023091,Computer Science & ICT,Bachelor (3 years),Italian,2
+023091,Computer Science & ICT,Master (2 years),English,3
+023091,Computer Science & ICT,Master (2 years),Italian,1
+023091,Economics & Business,Bachelor (3 years),Italian,2
+023091,Economics & Business,Master (2 years),English,1
+023091,Economics & Business,Master (2 years),Italian,4
+023091,Economics & Business,Master (2 years),Mixed,1
+023091,Education,Bachelor (3 years),Italian,1
+023091,Education,Master (2 years),Italian,1
+023091,Education,Single-cycle Master (5-6 years),Italian,1
+023091,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+023091,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+023091,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+023091,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+023091,Humanities,Bachelor (3 years),Italian,2
+023091,Humanities,Master (2 years),Italian,2
+023091,Languages,Bachelor (3 years),Italian,3
+023091,Languages,Master (2 years),English,2
+023091,Languages,Master (2 years),Italian,1
+023091,Law,Bachelor (3 years),Italian,1
+023091,Law,Master (2 years),Italian,1
+023091,Law,Master (2 years),Mixed,1
+023091,Law,Single-cycle Master (5-6 years),Italian,1
+023091,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,12
+023091,"Medicine, Health & Pharmacy",Master (2 years),Italian,5
+023091,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+023091,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+023091,"Politics, Social Sciences & Media",Master (2 years),Italian,2
+023091,Psychology,Bachelor (3 years),Italian,1
+023091,Psychology,Master (2 years),Italian,1
+023091,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+023091,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,3
+023091,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+023091,Sport Sciences,Bachelor (3 years),Italian,1
+023091,Sport Sciences,Master (2 years),Italian,1
+024116,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+024116,Art & Design,Bachelor (3 years),Italian,1
+024116,Economics & Business,Bachelor (3 years),Italian,2
+024116,Economics & Business,Master (2 years),English,1
+024116,Economics & Business,Master (2 years),Italian,1
+024116,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+024116,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+024116,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+024116,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,4
+024116,Sport Sciences,Master (2 years),Italian,1
+026086,Economics & Business,Bachelor (3 years),Italian,1
+026086,Economics & Business,Master (2 years),English,1
+026086,Languages,Bachelor (3 years),Italian,1
+026086,Languages,Master (2 years),Italian,1
+026086,Law,Single-cycle Master (5-6 years),Italian,1
+026086,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+026086,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+026086,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+027042,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+027042,Architecture & Civil Engineering,Master (2 years),English,4
+027042,Architecture & Civil Engineering,Master (2 years),Italian,1
+027042,Architecture & Civil Engineering,Master (2 years),Mixed,1
+027042,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+027042,Art & Design,Bachelor (3 years),Italian,3
+027042,Art & Design,Master (2 years),English,1
+027042,Art & Design,Master (2 years),Italian,4
+027042,Art & Design,Master (2 years),Mixed,1
+027042,Computer Science & ICT,Bachelor (3 years),Mixed,1
+027042,Computer Science & ICT,Master (2 years),English,2
+027042,Economics & Business,Bachelor (3 years),English,3
+027042,Economics & Business,Bachelor (3 years),Italian,2
+027042,Economics & Business,Master (2 years),English,5
+027042,Economics & Business,Master (2 years),Italian,3
+027042,Economics & Business,Master (2 years),Mixed,2
+027042,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+027042,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+027042,Humanities,Bachelor (3 years),English,1
+027042,Humanities,Bachelor (3 years),Italian,3
+027042,Humanities,Master (2 years),Italian,4
+027042,Humanities,Master (2 years),Mixed,1
+027042,Languages,Bachelor (3 years),Italian,1
+027042,Languages,Bachelor (3 years),Mixed,1
+027042,Languages,Master (2 years),Italian,2
+027042,Languages,Master (2 years),Mixed,3
+027042,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,6
+027042,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+027042,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+027042,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+027042,"Politics, Social Sciences & Media",Master (2 years),English,2
+027042,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+027042,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+027042,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+027042,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+027042,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,2
+028044,Agriculture & Veterinary,Bachelor (3 years),English,1
+028044,Agriculture & Veterinary,Bachelor (3 years),Italian,6
+028044,Agriculture & Veterinary,Master (2 years),English,3
+028044,Agriculture & Veterinary,Master (2 years),Italian,4
+028044,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+028044,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+028044,Economics & Business,Bachelor (3 years),Italian,1
+028044,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+028044,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+028044,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+028060,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+028060,Architecture & Civil Engineering,Master (2 years),English,1
+028060,Architecture & Civil Engineering,Master (2 years),Mixed,1
+028060,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+028060,Art & Design,Bachelor (3 years),Italian,3
+028060,Art & Design,Master (2 years),Italian,2
+028060,Computer Science & ICT,Bachelor (3 years),Italian,1
+028060,Computer Science & ICT,Master (2 years),English,4
+028060,Economics & Business,Bachelor (3 years),Italian,2
+028060,Economics & Business,Master (2 years),English,3
+028060,Economics & Business,Master (2 years),Italian,1
+028060,Economics & Business,Master (2 years),Mixed,1
+028060,Education,Bachelor (3 years),Italian,1
+028060,Education,Master (2 years),Italian,1
+028060,Education,Single-cycle Master (5-6 years),Italian,1
+028060,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,1
+028060,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,8
+028060,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,2
+028060,"Engineering (industrial, electronic, management)",Master (2 years),English,10
+028060,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+028060,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+028060,Humanities,Bachelor (3 years),Italian,3
+028060,Humanities,Bachelor (3 years),Mixed,1
+028060,Humanities,Master (2 years),Italian,5
+028060,Humanities,Master (2 years),Mixed,2
+028060,Languages,Bachelor (3 years),Italian,2
+028060,Languages,Master (2 years),Italian,3
+028060,Law,Bachelor (3 years),Italian,3
+028060,Law,Single-cycle Master (5-6 years),Italian,1
+028060,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,13
+028060,"Medicine, Health & Pharmacy",Master (2 years),Italian,6
+028060,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,7
+028060,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,4
+028060,"Politics, Social Sciences & Media",Master (2 years),English,4
+028060,"Politics, Social Sciences & Media",Master (2 years),Italian,4
+028060,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+028060,Psychology,Bachelor (3 years),English,1
+028060,Psychology,Bachelor (3 years),Italian,3
+028060,Psychology,Master (2 years),English,3
+028060,Psychology,Master (2 years),Italian,9
+028060,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,2
+028060,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,16
+028060,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,13
+028060,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+028060,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,3
+028060,Sport Sciences,Bachelor (3 years),Italian,1
+029041,Architecture & Civil Engineering,Master (2 years),English,1
+029041,Education,Bachelor (3 years),Italian,1
+029041,Education,Master (2 years),Italian,2
+029041,Law,Bachelor (3 years),Italian,1
+029041,Law,Single-cycle Master (5-6 years),Italian,1
+029041,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,4
+030129,Agriculture & Veterinary,Bachelor (3 years),Italian,4
+030129,Agriculture & Veterinary,Master (2 years),Italian,2
+030129,Agriculture & Veterinary,Master (2 years),Mixed,1
+030129,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+030129,Architecture & Civil Engineering,Master (2 years),Italian,3
+030129,Art & Design,Bachelor (3 years),Italian,1
+030129,Art & Design,Master (2 years),Italian,2
+030129,Computer Science & ICT,Bachelor (3 years),Italian,2
+030129,Computer Science & ICT,Master (2 years),English,1
+030129,Computer Science & ICT,Master (2 years),Italian,1
+030129,Economics & Business,Bachelor (3 years),English,1
+030129,Economics & Business,Bachelor (3 years),Italian,4
+030129,Economics & Business,Master (2 years),English,2
+030129,Economics & Business,Master (2 years),Italian,3
+030129,Education,Bachelor (3 years),Italian,1
+030129,Education,Single-cycle Master (5-6 years),Italian,1
+030129,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,5
+030129,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+030129,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+030129,Humanities,Bachelor (3 years),Italian,2
+030129,Humanities,Master (2 years),Italian,3
+030129,Languages,Bachelor (3 years),Italian,2
+030129,Languages,Master (2 years),Italian,2
+030129,Law,Bachelor (3 years),Italian,1
+030129,Law,Single-cycle Master (5-6 years),Italian,1
+030129,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,5
+030129,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+030129,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+030129,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+030129,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+030129,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+031007,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+031007,Art & Design,Bachelor (3 years),Italian,1
+031007,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+031007,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+031007,"Politics, Social Sciences & Media",Master (2 years),English,1
+031007,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+031007,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+032006,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+032006,Architecture & Civil Engineering,Master (2 years),English,1
+032006,Architecture & Civil Engineering,Master (2 years),Mixed,1
+032006,Computer Science & ICT,Bachelor (3 years),Italian,1
+032006,Computer Science & ICT,Master (2 years),English,1
+032006,Economics & Business,Bachelor (3 years),Mixed,2
+032006,Economics & Business,Master (2 years),Italian,2
+032006,Economics & Business,Master (2 years),Mixed,1
+032006,Education,Single-cycle Master (5-6 years),Italian,1
+032006,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+032006,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+032006,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+032006,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+032006,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,4
+032006,Humanities,Bachelor (3 years),Italian,3
+032006,Humanities,Master (2 years),Italian,2
+032006,Languages,Bachelor (3 years),Italian,3
+032006,Languages,Master (2 years),Italian,2
+032006,Law,Single-cycle Master (5-6 years),Italian,1
+032006,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+032006,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+032006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+032006,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+032006,"Politics, Social Sciences & Media",Master (2 years),English,1
+032006,"Politics, Social Sciences & Media",Master (2 years),Italian,2
+032006,Psychology,Bachelor (3 years),Italian,1
+032006,Psychology,Master (2 years),Italian,1
+032006,Psychology,Master (2 years),Mixed,1
+032006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+032006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+032006,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,3
+032006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,3
+032006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,5
+033032,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+033032,Agriculture & Veterinary,Bachelor (3 years),Mixed,1
+033032,Agriculture & Veterinary,Master (2 years),Italian,2
+033032,Architecture & Civil Engineering,Bachelor (3 years),Mixed,1
+033032,Architecture & Civil Engineering,Master (2 years),English,2
+033032,Economics & Business,Bachelor (3 years),Italian,1
+033032,Economics & Business,Bachelor (3 years),Mixed,1
+033032,Economics & Business,Master (2 years),English,1
+033032,Economics & Business,Master (2 years),Italian,3
+033032,Education,Bachelor (3 years),Italian,1
+033032,Education,Master (2 years),Italian,1
+033032,Education,Single-cycle Master (5-6 years),Italian,1
+033032,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+033032,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+033032,Law,Single-cycle Master (5-6 years),Italian,1
+033032,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+033032,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+034027,Agriculture & Veterinary,Bachelor (3 years),Italian,5
+034027,Agriculture & Veterinary,Master (2 years),English,1
+034027,Agriculture & Veterinary,Master (2 years),Italian,2
+034027,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+034027,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+034027,Architecture & Civil Engineering,Master (2 years),English,1
+034027,Architecture & Civil Engineering,Master (2 years),Italian,1
+034027,Architecture & Civil Engineering,Master (2 years),Mixed,1
+034027,Art & Design,Bachelor (3 years),Italian,2
+034027,Art & Design,Master (2 years),Italian,2
+034027,Computer Science & ICT,Bachelor (3 years),Italian,1
+034027,Computer Science & ICT,Master (2 years),English,1
+034027,Computer Science & ICT,Master (2 years),Italian,1
+034027,Economics & Business,Bachelor (3 years),Italian,2
+034027,Economics & Business,Master (2 years),English,2
+034027,Economics & Business,Master (2 years),Italian,3
+034027,Education,Bachelor (3 years),Italian,1
+034027,Education,Master (2 years),Italian,1
+034027,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,4
+034027,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+034027,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+034027,Humanities,Bachelor (3 years),Italian,2
+034027,Humanities,Master (2 years),Italian,3
+034027,Languages,Bachelor (3 years),Italian,2
+034027,Languages,Master (2 years),English,1
+034027,Law,Master (2 years),English,1
+034027,Law,Single-cycle Master (5-6 years),Italian,1
+034027,"Medicine, Health & Pharmacy",Bachelor (3 years),English,1
+034027,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,13
+034027,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+034027,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+034027,"Politics, Social Sciences & Media",Bachelor (3 years),English,1
+034027,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+034027,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+034027,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+034027,Psychology,Bachelor (3 years),Italian,1
+034027,Psychology,Master (2 years),Italian,2
+034027,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+034027,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+034027,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,12
+034027,Sport Sciences,Bachelor (3 years),Italian,1
+035033,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+035033,Agriculture & Veterinary,Master (2 years),Italian,2
+035033,Economics & Business,Bachelor (3 years),Italian,2
+035033,Economics & Business,Master (2 years),Italian,1
+035033,Education,Bachelor (3 years),Italian,1
+035033,Education,Master (2 years),Italian,2
+035033,Education,Single-cycle Master (5-6 years),Italian,1
+035033,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,5
+035033,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+035033,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+035033,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,6
+035033,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+035033,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+035033,"Politics, Social Sciences & Media",Master (2 years),Italian,2
+035033,Psychology,Bachelor (3 years),Italian,1
+035033,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+036023,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+036023,Architecture & Civil Engineering,Master (2 years),Italian,2
+036023,Computer Science & ICT,Bachelor (3 years),Italian,1
+036023,Computer Science & ICT,Master (2 years),Italian,1
+036023,Economics & Business,Bachelor (3 years),Italian,3
+036023,Economics & Business,Master (2 years),English,1
+036023,Economics & Business,Master (2 years),Italian,7
+036023,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,4
+036023,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+036023,"Engineering (industrial, electronic, management)",Master (2 years),Italian,5
+036023,Humanities,Bachelor (3 years),Italian,1
+036023,Humanities,Master (2 years),Italian,1
+036023,Languages,Bachelor (3 years),Italian,1
+036023,Languages,Master (2 years),English,1
+036023,Languages,Master (2 years),Italian,1
+036023,Law,Bachelor (3 years),Italian,1
+036023,Law,Single-cycle Master (5-6 years),Italian,1
+036023,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+036023,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+036023,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+036023,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+036023,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+036023,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+036023,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+036023,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,7
+037006,Agriculture & Veterinary,Bachelor (3 years),Italian,4
+037006,Agriculture & Veterinary,Master (2 years),English,2
+037006,Agriculture & Veterinary,Master (2 years),Italian,2
+037006,Architecture & Civil Engineering,Bachelor (3 years),Italian,4
+037006,Architecture & Civil Engineering,Master (2 years),English,2
+037006,Architecture & Civil Engineering,Master (2 years),Italian,1
+037006,Architecture & Civil Engineering,Master (2 years),Mixed,2
+037006,Art & Design,Bachelor (3 years),Italian,2
+037006,Art & Design,Master (2 years),Italian,5
+037006,Computer Science & ICT,Bachelor (3 years),Italian,2
+037006,Computer Science & ICT,Master (2 years),English,1
+037006,Computer Science & ICT,Master (2 years),Italian,2
+037006,Economics & Business,Bachelor (3 years),English,3
+037006,Economics & Business,Bachelor (3 years),Italian,3
+037006,Economics & Business,Master (2 years),English,9
+037006,Economics & Business,Master (2 years),Italian,2
+037006,Economics & Business,Master (2 years),Mixed,2
+037006,Education,Bachelor (3 years),Italian,2
+037006,Education,Master (2 years),Italian,3
+037006,Education,Single-cycle Master (5-6 years),Italian,1
+037006,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,10
+037006,"Engineering (industrial, electronic, management)",Master (2 years),English,4
+037006,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+037006,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,3
+037006,Humanities,Bachelor (3 years),Italian,4
+037006,Humanities,Master (2 years),English,1
+037006,Humanities,Master (2 years),Italian,6
+037006,Languages,Bachelor (3 years),Italian,2
+037006,Languages,Master (2 years),English,1
+037006,Languages,Master (2 years),Italian,3
+037006,Law,Bachelor (3 years),Italian,1
+037006,Law,Master (2 years),English,2
+037006,Law,Single-cycle Master (5-6 years),Italian,1
+037006,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,11
+037006,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+037006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+037006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+037006,"Politics, Social Sciences & Media",Bachelor (3 years),English,2
+037006,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+037006,"Politics, Social Sciences & Media",Master (2 years),English,2
+037006,"Politics, Social Sciences & Media",Master (2 years),Italian,9
+037006,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+037006,Psychology,Master (2 years),English,1
+037006,Psychology,Master (2 years),Italian,1
+037006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+037006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,11
+037006,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,14
+037006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,8
+037006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,4
+037006,Sport Sciences,Bachelor (3 years),Italian,1
+037006,Sport Sciences,Master (2 years),Italian,2
+038008,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+038008,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+038008,Architecture & Civil Engineering,Master (2 years),Italian,1
+038008,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+038008,Art & Design,Bachelor (3 years),Italian,1
+038008,Art & Design,Master (2 years),Italian,1
+038008,Computer Science & ICT,Bachelor (3 years),Italian,1
+038008,Computer Science & ICT,Master (2 years),Italian,1
+038008,Economics & Business,Bachelor (3 years),Italian,3
+038008,Economics & Business,Master (2 years),English,2
+038008,Economics & Business,Master (2 years),Italian,1
+038008,Education,Bachelor (3 years),Italian,1
+038008,Education,Master (2 years),Italian,1
+038008,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+038008,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+038008,Humanities,Bachelor (3 years),Italian,2
+038008,Humanities,Master (2 years),Italian,2
+038008,Languages,Bachelor (3 years),Italian,1
+038008,Languages,Master (2 years),Italian,1
+038008,Law,Bachelor (3 years),Italian,1
+038008,Law,Single-cycle Master (5-6 years),Italian,1
+038008,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,10
+038008,"Medicine, Health & Pharmacy",Master (2 years),Italian,4
+038008,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+038008,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+038008,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+038008,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+038008,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,6
+038008,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+038008,Sport Sciences,Bachelor (3 years),Italian,1
+039014,Architecture & Civil Engineering,Bachelor (3 years),English,1
+039014,Architecture & Civil Engineering,Master (2 years),English,2
+039014,Art & Design,Bachelor (3 years),Italian,1
+039014,Art & Design,Master (2 years),Italian,1
+039014,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+039014,Humanities,Master (2 years),Italian,1
+039014,Humanities,Single-cycle Master (5-6 years),Italian,1
+039014,Law,Bachelor (3 years),Italian,1
+039014,Law,Single-cycle Master (5-6 years),Italian,1
+039014,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+039014,"Politics, Social Sciences & Media",Master (2 years),English,1
+039014,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+039014,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+039014,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+039014,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+039014,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+040007,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+040007,Agriculture & Veterinary,Master (2 years),Italian,1
+040007,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+040007,Computer Science & ICT,Bachelor (3 years),Italian,1
+040007,Computer Science & ICT,Master (2 years),English,1
+040007,Computer Science & ICT,Master (2 years),Italian,1
+040007,Economics & Business,Bachelor (3 years),Italian,1
+040007,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,4
+040007,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+040007,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+040007,Psychology,Bachelor (3 years),Italian,1
+040007,Psychology,Master (2 years),English,1
+040007,Psychology,Master (2 years),Italian,3
+040012,Economics & Business,Bachelor (3 years),English,1
+040012,Economics & Business,Bachelor (3 years),Italian,1
+040012,Economics & Business,Master (2 years),English,2
+040012,Economics & Business,Master (2 years),Italian,3
+040012,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+040012,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+040012,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+040012,Languages,Bachelor (3 years),Italian,1
+040012,Languages,Master (2 years),English,1
+040012,Languages,Master (2 years),Mixed,1
+040012,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+040012,"Politics, Social Sciences & Media",Bachelor (3 years),English,1
+040012,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+040012,"Politics, Social Sciences & Media",Master (2 years),English,2
+040012,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+040012,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+042002,Agriculture & Veterinary,Bachelor (3 years),Italian,3
+042002,Agriculture & Veterinary,Master (2 years),English,1
+042002,Agriculture & Veterinary,Master (2 years),Italian,2
+042002,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+042002,Architecture & Civil Engineering,Master (2 years),English,1
+042002,Architecture & Civil Engineering,Master (2 years),Italian,1
+042002,Architecture & Civil Engineering,Master (2 years),Mixed,1
+042002,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Mixed,1
+042002,Computer Science & ICT,Master (2 years),Mixed,1
+042002,Economics & Business,Bachelor (3 years),English,2
+042002,Economics & Business,Bachelor (3 years),Italian,1
+042002,Economics & Business,Master (2 years),English,1
+042002,Economics & Business,Master (2 years),Italian,2
+042002,Economics & Business,Master (2 years),Mixed,2
+042002,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,6
+042002,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+042002,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+042002,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,6
+042002,"Medicine, Health & Pharmacy",Bachelor (3 years),Mixed,4
+042002,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+042002,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+042002,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+042002,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+042002,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+042002,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+042002,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+043007,Computer Science & ICT,Bachelor (3 years),Italian,2
+043007,Computer Science & ICT,Master (2 years),English,1
+043007,Economics & Business,Bachelor (3 years),Mixed,1
+043007,Economics & Business,Master (2 years),Mixed,1
+043007,Law,Bachelor (3 years),Italian,1
+043007,Law,Single-cycle Master (5-6 years),Italian,1
+043007,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+043007,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+043007,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,2
+043007,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+043007,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,4
+043007,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+043023,Art & Design,Bachelor (3 years),Italian,1
+043023,Art & Design,Master (2 years),Italian,1
+043023,Economics & Business,Bachelor (3 years),Italian,3
+043023,Economics & Business,Master (2 years),English,1
+043023,Economics & Business,Master (2 years),Mixed,2
+043023,Education,Bachelor (3 years),Italian,1
+043023,Education,Master (2 years),Italian,1
+043023,Education,Single-cycle Master (5-6 years),Italian,1
+043023,Humanities,Bachelor (3 years),Italian,2
+043023,Humanities,Master (2 years),Italian,5
+043023,Languages,Bachelor (3 years),Italian,2
+043023,Languages,Master (2 years),Italian,2
+043023,Law,Bachelor (3 years),English,1
+043023,Law,Bachelor (3 years),Italian,1
+043023,Law,Master (2 years),Italian,1
+043023,Law,Single-cycle Master (5-6 years),Mixed,1
+043023,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+043023,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+043023,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+043023,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+043023,"Politics, Social Sciences & Media",Master (2 years),English,1
+043023,"Politics, Social Sciences & Media",Master (2 years),Italian,2
+043023,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+048017,Agriculture & Veterinary,Bachelor (3 years),Italian,8
+048017,Agriculture & Veterinary,Master (2 years),English,1
+048017,Agriculture & Veterinary,Master (2 years),Italian,5
+048017,Architecture & Civil Engineering,Bachelor (3 years),Italian,4
+048017,Architecture & Civil Engineering,Master (2 years),English,1
+048017,Architecture & Civil Engineering,Master (2 years),Italian,5
+048017,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+048017,Art & Design,Bachelor (3 years),Italian,3
+048017,Art & Design,Master (2 years),Italian,4
+048017,Computer Science & ICT,Bachelor (3 years),Italian,1
+048017,Computer Science & ICT,Master (2 years),English,1
+048017,Computer Science & ICT,Master (2 years),Italian,1
+048017,Economics & Business,Bachelor (3 years),English,1
+048017,Economics & Business,Bachelor (3 years),Italian,2
+048017,Economics & Business,Master (2 years),English,3
+048017,Economics & Business,Master (2 years),Italian,2
+048017,Economics & Business,Master (2 years),Mixed,1
+048017,Education,Bachelor (3 years),Italian,1
+048017,Education,Master (2 years),Italian,3
+048017,Education,Single-cycle Master (5-6 years),Italian,1
+048017,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,6
+048017,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+048017,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+048017,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,3
+048017,Humanities,Bachelor (3 years),Italian,3
+048017,Humanities,Master (2 years),Italian,7
+048017,Languages,Bachelor (3 years),Italian,1
+048017,Languages,Master (2 years),Italian,2
+048017,Law,Bachelor (3 years),Italian,2
+048017,Law,Master (2 years),Italian,1
+048017,Law,Single-cycle Master (5-6 years),Italian,3
+048017,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,14
+048017,"Medicine, Health & Pharmacy",Master (2 years),Italian,4
+048017,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+048017,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+048017,"Politics, Social Sciences & Media",Master (2 years),Italian,7
+048017,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+048017,Psychology,Bachelor (3 years),Italian,1
+048017,Psychology,Master (2 years),Italian,2
+048017,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,12
+048017,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+048017,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,11
+048017,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,2
+048017,Sport Sciences,Bachelor (3 years),Italian,1
+048017,Sport Sciences,Master (2 years),Italian,1
+050026,Agriculture & Veterinary,Bachelor (3 years),Italian,5
+050026,Agriculture & Veterinary,Master (2 years),Italian,4
+050026,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+050026,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+050026,Architecture & Civil Engineering,Master (2 years),Italian,3
+050026,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+050026,Art & Design,Bachelor (3 years),Italian,1
+050026,Art & Design,Bachelor (3 years),Mixed,2
+050026,Art & Design,Master (2 years),Italian,1
+050026,Computer Science & ICT,Bachelor (3 years),Italian,1
+050026,Computer Science & ICT,Master (2 years),English,5
+050026,Economics & Business,Bachelor (3 years),English,1
+050026,Economics & Business,Bachelor (3 years),Italian,3
+050026,Economics & Business,Master (2 years),English,2
+050026,Economics & Business,Master (2 years),Italian,4
+050026,Economics & Business,Master (2 years),Mixed,1
+050026,Education,Single-cycle Master (5-6 years),Italian,1
+050026,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,11
+050026,"Engineering (industrial, electronic, management)",Master (2 years),English,7
+050026,"Engineering (industrial, electronic, management)",Master (2 years),Italian,8
+050026,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,2
+050026,Humanities,Bachelor (3 years),Italian,3
+050026,Humanities,Bachelor (3 years),Mixed,1
+050026,Humanities,Master (2 years),Italian,6
+050026,Languages,Bachelor (3 years),Italian,1
+050026,Languages,Master (2 years),Italian,2
+050026,Law,Bachelor (3 years),Italian,1
+050026,Law,Master (2 years),Italian,1
+050026,Law,Single-cycle Master (5-6 years),Italian,1
+050026,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,17
+050026,"Medicine, Health & Pharmacy",Master (2 years),Italian,4
+050026,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+050026,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+050026,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,1
+050026,"Politics, Social Sciences & Media",Master (2 years),Italian,5
+050026,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+050026,Psychology,Bachelor (3 years),Italian,1
+050026,Psychology,Master (2 years),Italian,1
+050026,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+050026,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,9
+050026,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,3
+050026,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,14
+050026,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+050026,Sport Sciences,Bachelor (3 years),Italian,1
+052032,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+052032,Art & Design,Bachelor (3 years),Italian,1
+052032,Art & Design,Master (2 years),Italian,1
+052032,Economics & Business,Bachelor (3 years),English,2
+052032,Economics & Business,Bachelor (3 years),Italian,1
+052032,Economics & Business,Bachelor (3 years),Mixed,1
+052032,Economics & Business,Master (2 years),English,3
+052032,Economics & Business,Master (2 years),Italian,3
+052032,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,1
+052032,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+052032,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+052032,Humanities,Bachelor (3 years),Italian,2
+052032,Humanities,Master (2 years),Italian,6
+052032,Languages,Bachelor (3 years),Italian,2
+052032,Languages,Master (2 years),English,1
+052032,Languages,Master (2 years),Italian,2
+052032,Law,Single-cycle Master (5-6 years),Italian,1
+052032,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,13
+052032,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+052032,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+052032,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,3
+052032,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+052032,"Politics, Social Sciences & Media",Master (2 years),English,1
+052032,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+052032,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+052032,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+052032,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+052032,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,7
+052032,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,5
+052032,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+054039,Agriculture & Veterinary,Bachelor (3 years),Italian,4
+054039,Agriculture & Veterinary,Master (2 years),Italian,3
+054039,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+054039,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+054039,Architecture & Civil Engineering,Master (2 years),Mixed,2
+054039,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+054039,Art & Design,Bachelor (3 years),Italian,2
+054039,Art & Design,Master (2 years),Italian,1
+054039,Computer Science & ICT,Bachelor (3 years),Italian,1
+054039,Computer Science & ICT,Master (2 years),Mixed,1
+054039,Economics & Business,Bachelor (3 years),Italian,4
+054039,Economics & Business,Master (2 years),English,1
+054039,Economics & Business,Master (2 years),Italian,1
+054039,Economics & Business,Master (2 years),Mixed,2
+054039,Education,Bachelor (3 years),Italian,1
+054039,Education,Master (2 years),Italian,1
+054039,Education,Single-cycle Master (5-6 years),Italian,1
+054039,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,2
+054039,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+054039,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+054039,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+054039,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,3
+054039,Humanities,Bachelor (3 years),Italian,3
+054039,Humanities,Master (2 years),Italian,4
+054039,Languages,Bachelor (3 years),Italian,1
+054039,Languages,Master (2 years),Italian,1
+054039,Law,Bachelor (3 years),Italian,1
+054039,Law,Single-cycle Master (5-6 years),Italian,1
+054039,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+054039,"Medicine, Health & Pharmacy",Master (2 years),Italian,4
+054039,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+054039,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+054039,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,1
+054039,"Politics, Social Sciences & Media",Master (2 years),Italian,5
+054039,"Politics, Social Sciences & Media",Master (2 years),Mixed,3
+054039,Psychology,Bachelor (3 years),Italian,1
+054039,Psychology,Master (2 years),Italian,1
+054039,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+054039,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,4
+054039,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,6
+054039,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,3
+054039,Sport Sciences,Bachelor (3 years),Italian,1
+054039,Sport Sciences,Master (2 years),Italian,1
+056059,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+056059,Agriculture & Veterinary,Bachelor (3 years),Mixed,1
+056059,Agriculture & Veterinary,Master (2 years),English,1
+056059,Agriculture & Veterinary,Master (2 years),Italian,2
+056059,Agriculture & Veterinary,Master (2 years),Mixed,1
+056059,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+056059,Art & Design,Bachelor (3 years),Italian,1
+056059,Art & Design,Bachelor (3 years),Mixed,1
+056059,Art & Design,Master (2 years),Italian,1
+056059,Computer Science & ICT,Master (2 years),Italian,1
+056059,Economics & Business,Bachelor (3 years),Italian,1
+056059,Economics & Business,Master (2 years),Italian,2
+056059,Education,Bachelor (3 years),Italian,1
+056059,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+056059,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+056059,Humanities,Bachelor (3 years),Italian,1
+056059,Humanities,Master (2 years),Italian,2
+056059,Humanities,Single-cycle Master (5-6 years),Italian,1
+056059,Languages,Bachelor (3 years),Italian,1
+056059,Languages,Master (2 years),Italian,1
+056059,Law,Single-cycle Master (5-6 years),Italian,1
+056059,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,4
+056059,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+056059,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+056059,"Politics, Social Sciences & Media",Master (2 years),English,1
+056059,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+056059,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,3
+056059,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+056059,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+056059,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+056059,Sport Sciences,Bachelor (3 years),Italian,1
+057059,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+057059,Agriculture & Veterinary,Master (2 years),English,2
+057059,Architecture & Civil Engineering,Bachelor (3 years),English,1
+057059,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+057059,Architecture & Civil Engineering,Master (2 years),English,1
+057059,Economics & Business,Bachelor (3 years),Italian,1
+057059,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,8
+057059,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+057059,"Politics, Social Sciences & Media",Master (2 years),English,1
+057059,Psychology,Bachelor (3 years),Italian,1
+058091,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+058091,Agriculture & Veterinary,Master (2 years),Italian,1
+058091,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,2
+058091,Architecture & Civil Engineering,Bachelor (3 years),Italian,9
+058091,Architecture & Civil Engineering,Master (2 years),English,2
+058091,Architecture & Civil Engineering,Master (2 years),Italian,10
+058091,Architecture & Civil Engineering,Master (2 years),Mixed,5
+058091,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,3
+058091,Art & Design,Bachelor (3 years),Italian,9
+058091,Art & Design,Master (2 years),English,3
+058091,Art & Design,Master (2 years),Italian,9
+058091,Art & Design,Master (2 years),Mixed,1
+058091,Computer Science & ICT,Bachelor (3 years),English,1
+058091,Computer Science & ICT,Bachelor (3 years),Italian,2
+058091,Computer Science & ICT,Master (2 years),English,4
+058091,Computer Science & ICT,Master (2 years),Italian,2
+058091,Economics & Business,Bachelor (3 years),English,5
+058091,Economics & Business,Bachelor (3 years),Italian,13
+058091,Economics & Business,Bachelor (3 years),Mixed,6
+058091,Economics & Business,Master (2 years),English,9
+058091,Economics & Business,Master (2 years),Italian,12
+058091,Economics & Business,Master (2 years),Mixed,18
+058091,Education,Bachelor (3 years),Italian,5
+058091,Education,Master (2 years),Italian,7
+058091,Education,Single-cycle Master (5-6 years),Italian,4
+058091,Education,Single-cycle Master (5-6 years),Mixed,1
+058091,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,2
+058091,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,26
+058091,"Engineering (industrial, electronic, management)",Master (2 years),English,9
+058091,"Engineering (industrial, electronic, management)",Master (2 years),Italian,15
+058091,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,12
+058091,Humanities,Bachelor (3 years),English,2
+058091,Humanities,Bachelor (3 years),Italian,11
+058091,Humanities,Master (2 years),English,2
+058091,Humanities,Master (2 years),Italian,17
+058091,Humanities,Single-cycle Master (5-6 years),Italian,1
+058091,Languages,Bachelor (3 years),Italian,9
+058091,Languages,Bachelor (3 years),Mixed,1
+058091,Languages,Master (2 years),English,1
+058091,Languages,Master (2 years),Italian,6
+058091,Languages,Master (2 years),Mixed,1
+058091,Law,Bachelor (3 years),English,1
+058091,Law,Bachelor (3 years),Italian,4
+058091,Law,Master (2 years),Italian,1
+058091,Law,Master (2 years),Mixed,2
+058091,Law,Single-cycle Master (5-6 years),Italian,6
+058091,Law,Single-cycle Master (5-6 years),Mixed,1
+058091,"Medicine, Health & Pharmacy",Bachelor (3 years),English,1
+058091,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,83
+058091,"Medicine, Health & Pharmacy",Bachelor (3 years),Mixed,5
+058091,"Medicine, Health & Pharmacy",Master (2 years),English,1
+058091,"Medicine, Health & Pharmacy",Master (2 years),Italian,19
+058091,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,7
+058091,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,24
+058091,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Mixed,1
+058091,"Politics, Social Sciences & Media",Bachelor (3 years),English,2
+058091,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,19
+058091,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,2
+058091,"Politics, Social Sciences & Media",Master (2 years),English,5
+058091,"Politics, Social Sciences & Media",Master (2 years),Italian,25
+058091,"Politics, Social Sciences & Media",Master (2 years),Mixed,6
+058091,Psychology,Bachelor (3 years),Italian,5
+058091,Psychology,Master (2 years),English,3
+058091,Psychology,Master (2 years),Italian,13
+058091,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+058091,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,32
+058091,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,8
+058091,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,33
+058091,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,6
+058091,Sport Sciences,Bachelor (3 years),Italian,2
+058091,Sport Sciences,Master (2 years),English,1
+058091,Sport Sciences,Master (2 years),Italian,3
+059011,Architecture & Civil Engineering,Bachelor (3 years),Mixed,1
+059011,Economics & Business,Bachelor (3 years),Italian,1
+059011,Economics & Business,Master (2 years),Italian,1
+059011,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+059011,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+059011,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,6
+059011,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+059011,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+059011,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+060019,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+060019,Architecture & Civil Engineering,Master (2 years),English,1
+060019,Architecture & Civil Engineering,Master (2 years),Italian,2
+060019,Art & Design,Master (2 years),Italian,1
+060019,Economics & Business,Bachelor (3 years),English,1
+060019,Economics & Business,Bachelor (3 years),Italian,1
+060019,Economics & Business,Bachelor (3 years),Mixed,1
+060019,Economics & Business,Master (2 years),English,2
+060019,Economics & Business,Master (2 years),Italian,1
+060019,Education,Bachelor (3 years),Italian,1
+060019,Education,Master (2 years),Italian,1
+060019,Education,Single-cycle Master (5-6 years),Italian,1
+060019,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,1
+060019,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+060019,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+060019,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+060019,Humanities,Bachelor (3 years),Italian,1
+060019,Humanities,Master (2 years),Italian,1
+060019,Languages,Bachelor (3 years),Italian,1
+060019,Languages,Master (2 years),Italian,2
+060019,Law,Bachelor (3 years),Italian,1
+060019,Law,Single-cycle Master (5-6 years),Italian,1
+060019,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,3
+060019,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+060019,Psychology,Bachelor (3 years),Italian,1
+060019,Sport Sciences,Bachelor (3 years),Italian,1
+060019,Sport Sciences,Master (2 years),Mixed,1
+061005,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+061005,Architecture & Civil Engineering,Master (2 years),English,1
+061005,Architecture & Civil Engineering,Master (2 years),Italian,2
+061005,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+061005,Art & Design,Bachelor (3 years),Italian,2
+061005,Art & Design,Master (2 years),Italian,1
+061005,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,4
+061005,"Engineering (industrial, electronic, management)",Master (2 years),Italian,7
+061005,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+061022,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+061022,Computer Science & ICT,Master (2 years),English,1
+061022,Economics & Business,Bachelor (3 years),Italian,1
+061022,Economics & Business,Master (2 years),Italian,1
+061022,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+061022,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+061022,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+061022,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+061022,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+061022,Psychology,Bachelor (3 years),Italian,1
+061022,Psychology,Master (2 years),Italian,2
+061022,Psychology,Master (2 years),Mixed,1
+061022,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+061022,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,5
+061022,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+061022,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+062008,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+062008,Architecture & Civil Engineering,Master (2 years),Italian,1
+062008,Economics & Business,Bachelor (3 years),Italian,2
+062008,Economics & Business,Master (2 years),Italian,1
+062008,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,3
+062008,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+062008,"Engineering (industrial, electronic, management)",Master (2 years),Italian,2
+062008,Law,Single-cycle Master (5-6 years),Italian,1
+062008,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+062008,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,4
+062008,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+062008,Sport Sciences,Bachelor (3 years),Italian,1
+063049,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+063049,Agriculture & Veterinary,Master (2 years),English,1
+063049,Agriculture & Veterinary,Master (2 years),Italian,2
+063049,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+063049,Architecture & Civil Engineering,Bachelor (3 years),English,2
+063049,Architecture & Civil Engineering,Bachelor (3 years),Italian,8
+063049,Architecture & Civil Engineering,Master (2 years),English,2
+063049,Architecture & Civil Engineering,Master (2 years),Italian,6
+063049,Architecture & Civil Engineering,Master (2 years),Mixed,2
+063049,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,2
+063049,Art & Design,Bachelor (3 years),Italian,3
+063049,Art & Design,Bachelor (3 years),Mixed,1
+063049,Art & Design,Master (2 years),English,1
+063049,Art & Design,Master (2 years),Italian,2
+063049,Computer Science & ICT,Bachelor (3 years),Italian,2
+063049,Computer Science & ICT,Master (2 years),English,2
+063049,Computer Science & ICT,Master (2 years),Italian,2
+063049,Economics & Business,Bachelor (3 years),Italian,7
+063049,Economics & Business,Bachelor (3 years),Mixed,4
+063049,Economics & Business,Master (2 years),English,2
+063049,Economics & Business,Master (2 years),Italian,9
+063049,Economics & Business,Master (2 years),Mixed,1
+063049,Education,Bachelor (3 years),Italian,1
+063049,Education,Master (2 years),Italian,5
+063049,Education,Single-cycle Master (5-6 years),Italian,1
+063049,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,17
+063049,"Engineering (industrial, electronic, management)",Master (2 years),English,4
+063049,"Engineering (industrial, electronic, management)",Master (2 years),Italian,10
+063049,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,6
+063049,Humanities,Bachelor (3 years),Italian,4
+063049,Humanities,Master (2 years),Italian,7
+063049,Humanities,Single-cycle Master (5-6 years),Italian,1
+063049,Languages,Bachelor (3 years),Italian,6
+063049,Languages,Master (2 years),English,1
+063049,Languages,Master (2 years),Italian,5
+063049,Languages,Master (2 years),Mixed,1
+063049,Law,Bachelor (3 years),Italian,1
+063049,Law,Single-cycle Master (5-6 years),Italian,3
+063049,"Medicine, Health & Pharmacy",Bachelor (3 years),English,1
+063049,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,37
+063049,"Medicine, Health & Pharmacy",Master (2 years),Italian,10
+063049,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,2
+063049,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,8
+063049,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,8
+063049,"Politics, Social Sciences & Media",Master (2 years),English,2
+063049,"Politics, Social Sciences & Media",Master (2 years),Italian,12
+063049,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+063049,Psychology,Bachelor (3 years),Italian,2
+063049,Psychology,Master (2 years),Italian,2
+063049,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+063049,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,18
+063049,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,4
+063049,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,15
+063049,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,3
+063049,Sport Sciences,Bachelor (3 years),Italian,1
+063049,Sport Sciences,Master (2 years),Italian,2
+065052,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+065052,Agriculture & Veterinary,Master (2 years),Italian,1
+065052,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+065052,Architecture & Civil Engineering,Master (2 years),Italian,2
+065052,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+065052,Art & Design,Bachelor (3 years),Italian,2
+065052,Art & Design,Master (2 years),Italian,2
+065052,Computer Science & ICT,Bachelor (3 years),Italian,1
+065052,Computer Science & ICT,Master (2 years),Italian,1
+065052,Computer Science & ICT,Master (2 years),Mixed,1
+065052,Economics & Business,Bachelor (3 years),Italian,4
+065052,Economics & Business,Master (2 years),Italian,4
+065052,Economics & Business,Master (2 years),Mixed,1
+065052,Education,Bachelor (3 years),Italian,1
+065052,Education,Master (2 years),Italian,2
+065052,Education,Single-cycle Master (5-6 years),Italian,1
+065052,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,6
+065052,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+065052,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+065052,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+065052,Humanities,Bachelor (3 years),Italian,2
+065052,Humanities,Master (2 years),Italian,5
+065052,Languages,Bachelor (3 years),Italian,1
+065052,Languages,Master (2 years),Italian,1
+065052,Law,Bachelor (3 years),Italian,1
+065052,Law,Single-cycle Master (5-6 years),Italian,1
+065052,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+065052,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+065052,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+065052,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,5
+065052,"Politics, Social Sciences & Media",Master (2 years),Italian,7
+065052,Psychology,Master (2 years),Italian,1
+065052,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,9
+065052,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+065052,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,6
+065052,Sport Sciences,Bachelor (3 years),Italian,1
+065052,Sport Sciences,Master (2 years),Italian,2
+066049,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+066049,Architecture & Civil Engineering,Master (2 years),Italian,1
+066049,Architecture & Civil Engineering,Master (2 years),Mixed,2
+066049,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+066049,Art & Design,Master (2 years),Italian,1
+066049,Computer Science & ICT,Bachelor (3 years),Italian,1
+066049,Computer Science & ICT,Master (2 years),English,2
+066049,Economics & Business,Bachelor (3 years),Italian,1
+066049,Economics & Business,Master (2 years),Mixed,1
+066049,Education,Bachelor (3 years),Italian,1
+066049,Education,Single-cycle Master (5-6 years),Italian,1
+066049,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+066049,"Engineering (industrial, electronic, management)",Master (2 years),English,5
+066049,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+066049,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,2
+066049,Humanities,Bachelor (3 years),Italian,2
+066049,Humanities,Master (2 years),Italian,2
+066049,Languages,Bachelor (3 years),Italian,1
+066049,Languages,Master (2 years),Italian,1
+066049,Law,Bachelor (3 years),Italian,1
+066049,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,12
+066049,"Medicine, Health & Pharmacy",Master (2 years),Italian,7
+066049,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+066049,Psychology,Bachelor (3 years),Italian,1
+066049,Psychology,Master (2 years),Italian,1
+066049,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,6
+066049,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,4
+066049,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+066049,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+066049,Sport Sciences,Bachelor (3 years),Italian,1
+066049,Sport Sciences,Master (2 years),Italian,1
+067041,Agriculture & Veterinary,Bachelor (3 years),Italian,3
+067041,Agriculture & Veterinary,Master (2 years),English,1
+067041,Agriculture & Veterinary,Master (2 years),Italian,1
+067041,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+067041,Art & Design,Bachelor (3 years),Italian,1
+067041,Art & Design,Master (2 years),Italian,1
+067041,Economics & Business,Bachelor (3 years),Italian,3
+067041,Economics & Business,Master (2 years),Italian,1
+067041,Law,Bachelor (3 years),Italian,1
+067041,Law,Master (2 years),Italian,1
+067041,Law,Single-cycle Master (5-6 years),Italian,1
+067041,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+067041,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+067041,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+067041,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+067041,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+067041,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+067041,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+068028,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+068028,Architecture & Civil Engineering,Master (2 years),Mixed,1
+068028,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+068028,Art & Design,Bachelor (3 years),Italian,1
+068028,Art & Design,Master (2 years),Italian,1
+068028,Economics & Business,Bachelor (3 years),Italian,4
+068028,Economics & Business,Bachelor (3 years),Mixed,1
+068028,Economics & Business,Master (2 years),Italian,4
+068028,Economics & Business,Master (2 years),Mixed,2
+068028,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+068028,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+068028,Languages,Bachelor (3 years),Italian,2
+068028,Languages,Master (2 years),Italian,2
+068028,Law,Bachelor (3 years),Italian,1
+068028,Law,Master (2 years),Italian,1
+068028,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+068028,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,1
+068028,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+069022,Art & Design,Bachelor (3 years),Italian,1
+069022,Art & Design,Master (2 years),Italian,1
+069022,Education,Bachelor (3 years),Italian,1
+069022,Education,Master (2 years),Italian,1
+069022,Humanities,Bachelor (3 years),Italian,2
+069022,Humanities,Master (2 years),Italian,5
+069022,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,15
+069022,"Medicine, Health & Pharmacy",Master (2 years),English,1
+069022,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+069022,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+069022,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,1
+069022,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+069022,Psychology,Bachelor (3 years),Italian,1
+069022,Psychology,Master (2 years),English,1
+069022,Psychology,Master (2 years),Italian,3
+069022,Psychology,Master (2 years),Mixed,1
+069022,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,2
+069022,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+069022,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+069022,Sport Sciences,Bachelor (3 years),Italian,1
+070006,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+070006,Agriculture & Veterinary,Master (2 years),Italian,4
+070006,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+070006,Architecture & Civil Engineering,Master (2 years),Italian,1
+070006,Art & Design,Bachelor (3 years),Italian,1
+070006,Art & Design,Master (2 years),Italian,1
+070006,Economics & Business,Bachelor (3 years),Italian,1
+070006,Economics & Business,Master (2 years),English,1
+070006,Economics & Business,Master (2 years),Mixed,1
+070006,Education,Single-cycle Master (5-6 years),Italian,1
+070006,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+070006,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+070006,Humanities,Bachelor (3 years),Italian,1
+070006,Humanities,Master (2 years),Italian,1
+070006,Law,Bachelor (3 years),Italian,1
+070006,Law,Single-cycle Master (5-6 years),Italian,1
+070006,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,5
+070006,"Medicine, Health & Pharmacy",Master (2 years),Italian,5
+070006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+070006,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+070006,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+070006,Psychology,Bachelor (3 years),Italian,1
+070006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,1
+070006,Sport Sciences,Bachelor (3 years),Italian,1
+070006,Sport Sciences,Master (2 years),Italian,1
+071024,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+071024,Agriculture & Veterinary,Master (2 years),Italian,1
+071024,Agriculture & Veterinary,Master (2 years),Mixed,1
+071024,Art & Design,Bachelor (3 years),Italian,1
+071024,Economics & Business,Bachelor (3 years),Italian,6
+071024,Economics & Business,Master (2 years),Italian,4
+071024,Education,Bachelor (3 years),Italian,1
+071024,Education,Master (2 years),Italian,2
+071024,Education,Single-cycle Master (5-6 years),Italian,1
+071024,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+071024,Humanities,Bachelor (3 years),Italian,1
+071024,Humanities,Master (2 years),Italian,2
+071024,Languages,Bachelor (3 years),Italian,1
+071024,Languages,Master (2 years),Italian,1
+071024,Law,Bachelor (3 years),Italian,3
+071024,Law,Master (2 years),Italian,2
+071024,Law,Single-cycle Master (5-6 years),Italian,1
+071024,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+071024,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+071024,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,2
+071024,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,2
+071024,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+071024,Psychology,Bachelor (3 years),Italian,1
+071024,Psychology,Master (2 years),Italian,1
+071024,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,2
+071024,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+071024,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+071024,Sport Sciences,Bachelor (3 years),Italian,1
+072006,Agriculture & Veterinary,Bachelor (3 years),Italian,4
+072006,Agriculture & Veterinary,Master (2 years),English,1
+072006,Agriculture & Veterinary,Master (2 years),Italian,4
+072006,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+072006,Architecture & Civil Engineering,Bachelor (3 years),English,1
+072006,Architecture & Civil Engineering,Bachelor (3 years),Italian,3
+072006,Architecture & Civil Engineering,Master (2 years),Italian,4
+072006,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+072006,Art & Design,Bachelor (3 years),Italian,3
+072006,Art & Design,Master (2 years),Italian,2
+072006,Art & Design,Master (2 years),Mixed,1
+072006,Computer Science & ICT,Bachelor (3 years),Italian,2
+072006,Computer Science & ICT,Master (2 years),English,1
+072006,Computer Science & ICT,Master (2 years),Italian,2
+072006,Economics & Business,Bachelor (3 years),Italian,5
+072006,Economics & Business,Master (2 years),Italian,8
+072006,Economics & Business,Master (2 years),Mixed,1
+072006,Education,Bachelor (3 years),Italian,1
+072006,Education,Master (2 years),Italian,1
+072006,Education,Single-cycle Master (5-6 years),Italian,1
+072006,"Engineering (industrial, electronic, management)",Bachelor (3 years),English,1
+072006,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,7
+072006,"Engineering (industrial, electronic, management)",Master (2 years),English,5
+072006,"Engineering (industrial, electronic, management)",Master (2 years),Italian,5
+072006,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+072006,Humanities,Bachelor (3 years),Italian,3
+072006,Humanities,Master (2 years),Italian,5
+072006,Humanities,Single-cycle Master (5-6 years),Italian,1
+072006,Languages,Bachelor (3 years),Italian,2
+072006,Languages,Master (2 years),Italian,2
+072006,Law,Bachelor (3 years),Italian,2
+072006,Law,Master (2 years),Italian,1
+072006,Law,Single-cycle Master (5-6 years),Italian,1
+072006,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,20
+072006,"Medicine, Health & Pharmacy",Master (2 years),Italian,5
+072006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+072006,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+072006,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,4
+072006,"Politics, Social Sciences & Media",Master (2 years),Italian,6
+072006,Psychology,Bachelor (3 years),Italian,1
+072006,Psychology,Master (2 years),English,1
+072006,Psychology,Master (2 years),Italian,1
+072006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+072006,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,11
+072006,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,2
+072006,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,18
+072006,Sport Sciences,Bachelor (3 years),Italian,1
+072006,Sport Sciences,Master (2 years),Italian,1
+072015,Economics & Business,Bachelor (3 years),English,1
+072015,Economics & Business,Bachelor (3 years),Italian,1
+072015,Economics & Business,Master (2 years),Mixed,1
+072015,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,2
+072015,"Engineering (industrial, electronic, management)",Master (2 years),Italian,1
+072015,Law,Single-cycle Master (5-6 years),Italian,1
+072015,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,3
+075035,Agriculture & Veterinary,Bachelor (3 years),Italian,1
+075035,Architecture & Civil Engineering,Bachelor (3 years),Italian,1
+075035,Architecture & Civil Engineering,Master (2 years),Italian,1
+075035,Art & Design,Bachelor (3 years),Italian,2
+075035,Art & Design,Master (2 years),Italian,2
+075035,Computer Science & ICT,Master (2 years),Italian,1
+075035,Economics & Business,Bachelor (3 years),Italian,3
+075035,Economics & Business,Bachelor (3 years),Mixed,1
+075035,Economics & Business,Master (2 years),Italian,4
+075035,Economics & Business,Master (2 years),Mixed,1
+075035,Education,Bachelor (3 years),Italian,1
+075035,Education,Master (2 years),Italian,1
+075035,Education,Single-cycle Master (5-6 years),Italian,1
+075035,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,5
+075035,"Engineering (industrial, electronic, management)",Master (2 years),English,3
+075035,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+075035,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+075035,Humanities,Bachelor (3 years),Italian,2
+075035,Humanities,Master (2 years),Italian,4
+075035,Languages,Bachelor (3 years),Italian,2
+075035,Languages,Master (2 years),Italian,1
+075035,Languages,Master (2 years),Mixed,1
+075035,Law,Bachelor (3 years),Italian,2
+075035,Law,Single-cycle Master (5-6 years),Italian,1
+075035,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,2
+075035,"Medicine, Health & Pharmacy",Master (2 years),Italian,3
+075035,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,1
+075035,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+075035,"Politics, Social Sciences & Media",Master (2 years),English,1
+075035,"Politics, Social Sciences & Media",Master (2 years),Italian,4
+075035,Psychology,Bachelor (3 years),Italian,1
+075035,Psychology,Master (2 years),Italian,1
+075035,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+075035,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+075035,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,6
+075035,Sport Sciences,Bachelor (3 years),Italian,1
+078102,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+078102,Architecture & Civil Engineering,Master (2 years),English,1
+078102,Architecture & Civil Engineering,Master (2 years),Mixed,2
+078102,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+078102,Art & Design,Bachelor (3 years),Italian,1
+078102,Art & Design,Master (2 years),Italian,2
+078102,Computer Science & ICT,Bachelor (3 years),Italian,1
+078102,Computer Science & ICT,Master (2 years),English,1
+078102,Economics & Business,Bachelor (3 years),Italian,3
+078102,Economics & Business,Master (2 years),English,1
+078102,Economics & Business,Master (2 years),Italian,3
+078102,Education,Bachelor (3 years),Italian,1
+078102,Education,Master (2 years),Italian,1
+078102,Education,Single-cycle Master (5-6 years),Italian,1
+078102,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,8
+078102,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+078102,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+078102,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,3
+078102,Humanities,Bachelor (3 years),Italian,3
+078102,Humanities,Master (2 years),Italian,4
+078102,Humanities,Single-cycle Master (5-6 years),Italian,1
+078102,Languages,Bachelor (3 years),Italian,2
+078102,Languages,Master (2 years),Italian,2
+078102,Law,Bachelor (3 years),Italian,1
+078102,Law,Single-cycle Master (5-6 years),Italian,1
+078102,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,3
+078102,"Medicine, Health & Pharmacy",Master (2 years),Italian,1
+078102,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,3
+078102,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,4
+078102,"Politics, Social Sciences & Media",Master (2 years),Italian,6
+078102,Psychology,Bachelor (3 years),Italian,1
+078102,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,12
+078102,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,4
+078102,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,4
+078102,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,1
+078102,Sport Sciences,Bachelor (3 years),Italian,1
+082053,Agriculture & Veterinary,Bachelor (3 years),Italian,4
+082053,Agriculture & Veterinary,Master (2 years),English,1
+082053,Agriculture & Veterinary,Master (2 years),Italian,6
+082053,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+082053,Architecture & Civil Engineering,Bachelor (3 years),Italian,5
+082053,Architecture & Civil Engineering,Master (2 years),English,2
+082053,Architecture & Civil Engineering,Master (2 years),Italian,3
+082053,Architecture & Civil Engineering,Master (2 years),Mixed,1
+082053,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+082053,Art & Design,Bachelor (3 years),Italian,3
+082053,Art & Design,Master (2 years),Italian,3
+082053,Art & Design,Master (2 years),Mixed,1
+082053,Computer Science & ICT,Bachelor (3 years),Italian,2
+082053,Computer Science & ICT,Master (2 years),English,1
+082053,Computer Science & ICT,Master (2 years),Mixed,1
+082053,Economics & Business,Bachelor (3 years),Italian,4
+082053,Economics & Business,Bachelor (3 years),Mixed,1
+082053,Economics & Business,Master (2 years),English,1
+082053,Economics & Business,Master (2 years),Italian,1
+082053,Economics & Business,Master (2 years),Mixed,3
+082053,Education,Bachelor (3 years),Italian,1
+082053,Education,Master (2 years),Italian,3
+082053,Education,Single-cycle Master (5-6 years),Italian,2
+082053,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,10
+082053,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,2
+082053,"Engineering (industrial, electronic, management)",Master (2 years),English,2
+082053,"Engineering (industrial, electronic, management)",Master (2 years),Italian,4
+082053,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,4
+082053,Humanities,Bachelor (3 years),Italian,3
+082053,Humanities,Master (2 years),Italian,6
+082053,Humanities,Single-cycle Master (5-6 years),Italian,1
+082053,Languages,Bachelor (3 years),Italian,2
+082053,Languages,Master (2 years),Italian,3
+082053,Law,Single-cycle Master (5-6 years),Italian,2
+082053,"Medicine, Health & Pharmacy",Bachelor (3 years),English,1
+082053,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,16
+082053,"Medicine, Health & Pharmacy",Master (2 years),Italian,6
+082053,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+082053,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,4
+082053,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,1
+082053,"Politics, Social Sciences & Media",Master (2 years),English,2
+082053,"Politics, Social Sciences & Media",Master (2 years),Italian,4
+082053,"Politics, Social Sciences & Media",Master (2 years),Mixed,2
+082053,Psychology,Bachelor (3 years),Italian,1
+082053,Psychology,Master (2 years),Italian,1
+082053,Psychology,Master (2 years),Mixed,2
+082053,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,10
+082053,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+082053,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,9
+082053,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,3
+082053,Sport Sciences,Bachelor (3 years),Italian,1
+082053,Sport Sciences,Master (2 years),Italian,2
+083048,Agriculture & Veterinary,Bachelor (3 years),Italian,3
+083048,Agriculture & Veterinary,Master (2 years),Italian,1
+083048,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+083048,Architecture & Civil Engineering,Bachelor (3 years),Mixed,1
+083048,Architecture & Civil Engineering,Master (2 years),Mixed,1
+083048,Art & Design,Bachelor (3 years),Italian,2
+083048,Art & Design,Master (2 years),Italian,1
+083048,Computer Science & ICT,Bachelor (3 years),Mixed,1
+083048,Computer Science & ICT,Master (2 years),English,1
+083048,Economics & Business,Bachelor (3 years),Italian,2
+083048,Economics & Business,Bachelor (3 years),Mixed,2
+083048,Economics & Business,Master (2 years),Italian,1
+083048,Economics & Business,Master (2 years),Mixed,3
+083048,Education,Bachelor (3 years),Italian,1
+083048,Education,Master (2 years),Italian,1
+083048,Education,Single-cycle Master (5-6 years),Italian,1
+083048,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,4
+083048,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+083048,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+083048,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,1
+083048,Humanities,Bachelor (3 years),Italian,2
+083048,Humanities,Master (2 years),Italian,5
+083048,Languages,Bachelor (3 years),Italian,2
+083048,Languages,Master (2 years),Italian,1
+083048,Law,Bachelor (3 years),English,1
+083048,Law,Bachelor (3 years),Italian,2
+083048,Law,Master (2 years),Italian,1
+083048,Law,Single-cycle Master (5-6 years),Italian,1
+083048,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,14
+083048,"Medicine, Health & Pharmacy",Master (2 years),Italian,5
+083048,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+083048,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+083048,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+083048,"Politics, Social Sciences & Media",Bachelor (3 years),Mixed,1
+083048,"Politics, Social Sciences & Media",Master (2 years),Italian,4
+083048,Psychology,Bachelor (3 years),Italian,2
+083048,Psychology,Master (2 years),Italian,1
+083048,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),English,1
+083048,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,7
+083048,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,1
+083048,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+083048,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,5
+083048,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,4
+083048,Sport Sciences,Bachelor (3 years),Italian,1
+087015,Agriculture & Veterinary,Bachelor (3 years),Italian,3
+087015,Agriculture & Veterinary,Master (2 years),English,1
+087015,Agriculture & Veterinary,Master (2 years),Italian,2
+087015,Architecture & Civil Engineering,Bachelor (3 years),Italian,2
+087015,Architecture & Civil Engineering,Master (2 years),Italian,3
+087015,Architecture & Civil Engineering,Single-cycle Master (5-6 years),Italian,1
+087015,Art & Design,Bachelor (3 years),Italian,1
+087015,Art & Design,Master (2 years),Italian,2
+087015,Computer Science & ICT,Bachelor (3 years),Italian,1
+087015,Computer Science & ICT,Master (2 years),English,1
+087015,Computer Science & ICT,Master (2 years),Italian,1
+087015,Economics & Business,Bachelor (3 years),Italian,3
+087015,Economics & Business,Master (2 years),Italian,3
+087015,Economics & Business,Master (2 years),Mixed,1
+087015,Education,Bachelor (3 years),Italian,1
+087015,Education,Master (2 years),Italian,1
+087015,Education,Single-cycle Master (5-6 years),Italian,1
+087015,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,5
+087015,"Engineering (industrial, electronic, management)",Master (2 years),English,6
+087015,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+087015,Humanities,Bachelor (3 years),Italian,2
+087015,Humanities,Master (2 years),Italian,5
+087015,Languages,Bachelor (3 years),Italian,1
+087015,Languages,Master (2 years),Italian,2
+087015,Law,Single-cycle Master (5-6 years),Italian,1
+087015,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,14
+087015,"Medicine, Health & Pharmacy",Master (2 years),Italian,4
+087015,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+087015,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+087015,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,4
+087015,"Politics, Social Sciences & Media",Master (2 years),English,1
+087015,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+087015,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+087015,Psychology,Bachelor (3 years),Italian,1
+087015,Psychology,Master (2 years),Italian,1
+087015,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+087015,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Mixed,1
+087015,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+087015,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,10
+087015,Sport Sciences,Bachelor (3 years),Italian,1
+090064,Agriculture & Veterinary,Bachelor (3 years),Italian,2
+090064,Agriculture & Veterinary,Master (2 years),English,1
+090064,Agriculture & Veterinary,Master (2 years),Italian,2
+090064,Agriculture & Veterinary,Single-cycle Master (5-6 years),Italian,1
+090064,Art & Design,Bachelor (3 years),Italian,1
+090064,Economics & Business,Bachelor (3 years),Italian,4
+090064,Economics & Business,Master (2 years),Italian,1
+090064,Economics & Business,Master (2 years),Mixed,1
+090064,Education,Bachelor (3 years),Italian,1
+090064,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,1
+090064,"Engineering (industrial, electronic, management)",Bachelor (3 years),Mixed,1
+090064,Humanities,Bachelor (3 years),Italian,1
+090064,Humanities,Master (2 years),Italian,4
+090064,Languages,Bachelor (3 years),Italian,1
+090064,Languages,Master (2 years),Italian,1
+090064,Law,Bachelor (3 years),Italian,1
+090064,Law,Master (2 years),Italian,1
+090064,Law,Single-cycle Master (5-6 years),Italian,1
+090064,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,7
+090064,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+090064,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,4
+090064,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+090064,"Politics, Social Sciences & Media",Master (2 years),Italian,1
+090064,Psychology,Bachelor (3 years),Italian,1
+090064,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,4
+090064,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+090064,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+090064,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,2
+090064,Sport Sciences,Bachelor (3 years),Italian,1
+092009,Architecture & Civil Engineering,Bachelor (3 years),Italian,4
+092009,Architecture & Civil Engineering,Master (2 years),Italian,1
+092009,Architecture & Civil Engineering,Master (2 years),Mixed,2
+092009,Art & Design,Bachelor (3 years),Italian,2
+092009,Art & Design,Master (2 years),Italian,1
+092009,Art & Design,Master (2 years),Mixed,1
+092009,Computer Science & ICT,Bachelor (3 years),Italian,2
+092009,Computer Science & ICT,Master (2 years),Italian,1
+092009,Computer Science & ICT,Master (2 years),Mixed,1
+092009,Economics & Business,Bachelor (3 years),Italian,1
+092009,Economics & Business,Bachelor (3 years),Mixed,1
+092009,Economics & Business,Master (2 years),English,1
+092009,Economics & Business,Master (2 years),Italian,1
+092009,Economics & Business,Master (2 years),Mixed,2
+092009,Education,Bachelor (3 years),Italian,1
+092009,Education,Master (2 years),Italian,1
+092009,Education,Single-cycle Master (5-6 years),Italian,1
+092009,"Engineering (industrial, electronic, management)",Bachelor (3 years),Italian,7
+092009,"Engineering (industrial, electronic, management)",Master (2 years),English,1
+092009,"Engineering (industrial, electronic, management)",Master (2 years),Italian,3
+092009,"Engineering (industrial, electronic, management)",Master (2 years),Mixed,4
+092009,Humanities,Bachelor (3 years),Italian,2
+092009,Humanities,Master (2 years),Italian,5
+092009,Humanities,Single-cycle Master (5-6 years),Italian,1
+092009,Languages,Bachelor (3 years),Italian,2
+092009,Languages,Master (2 years),Italian,2
+092009,Law,Bachelor (3 years),Italian,1
+092009,Law,Single-cycle Master (5-6 years),Italian,1
+092009,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,10
+092009,"Medicine, Health & Pharmacy",Master (2 years),Italian,2
+092009,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+092009,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Italian,3
+092009,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),Mixed,1
+092009,"Politics, Social Sciences & Media",Bachelor (3 years),Italian,3
+092009,"Politics, Social Sciences & Media",Master (2 years),Italian,3
+092009,"Politics, Social Sciences & Media",Master (2 years),Mixed,1
+092009,Psychology,Bachelor (3 years),Italian,1
+092009,Psychology,Master (2 years),Italian,1
+092009,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,8
+092009,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+092009,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,6
+092009,"Sciences (math, physics, chemistry, biology)",Master (2 years),Mixed,3
+092009,Sport Sciences,Bachelor (3 years),Italian,1
+099014,Art & Design,Bachelor (3 years),Italian,1
+099014,Art & Design,Master (2 years),English,1
+099014,Economics & Business,Bachelor (3 years),English,1
+099014,Economics & Business,Bachelor (3 years),Mixed,1
+099014,Economics & Business,Master (2 years),English,3
+099014,Economics & Business,Master (2 years),Italian,1
+099014,Education,Bachelor (3 years),Italian,1
+099014,Education,Master (2 years),Italian,1
+099014,"Medicine, Health & Pharmacy",Bachelor (3 years),Italian,1
+099014,"Medicine, Health & Pharmacy",Single-cycle Master (5-6 years),English,1
+099014,"Sciences (math, physics, chemistry, biology)",Bachelor (3 years),Italian,2
+099014,"Sciences (math, physics, chemistry, biology)",Master (2 years),English,1
+099014,"Sciences (math, physics, chemistry, biology)",Master (2 years),Italian,2
+099014,Sport Sciences,Bachelor (3 years),Italian,1
